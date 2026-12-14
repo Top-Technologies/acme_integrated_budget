@@ -21,6 +21,73 @@ class TestIntegratedBudget(TransactionCase):
     def _approve(self, budget):
         budget.sudo().write({"state": "approved"})
 
+    def test_pipeline_cash_timing_and_consolidated_cashflow(self):
+        department = self.env["hr.department"].create({"name": "EMD Cash Plan"})
+        budget = self._create_budget(department)
+        budget.write({"date_from": "2026-07-08", "date_to": "2027-07-07"})
+        revenue = self.env["acme.department.budget.line"].sudo().create({
+            "budget_id": budget.id,
+            "description": "Project Alpha Revenue",
+            "plan_type": "revenue",
+            "category": "Projects",
+            "business_type": "project",
+            "planning_item_code": "EMD-A",
+            "forecast_stage": "bidding",
+            "probability": 50,
+        })
+        direct_cost = self.env["acme.department.budget.line"].sudo().create({
+            "budget_id": budget.id,
+            "description": "Project Alpha Direct Cost",
+            "plan_type": "cost",
+            "category": "Project Costs",
+            "business_type": "project",
+            "planning_item_code": "EMD-A",
+        })
+        inventory = self.env["acme.department.budget.line"].sudo().create({
+            "budget_id": budget.id,
+            "description": "Stock Replenishment",
+            "plan_type": "cost",
+            "category": "Inventory Purchases",
+            "business_type": "stock",
+            "cash_only": True,
+        })
+        revenue.month_plan_ids.write({
+            "manual_amount": 100,
+            "cash_schedule_basis": "manual",
+            "manual_cash_amount": 80,
+            "withholding_tax_amount": 10,
+        })
+        direct_cost.month_plan_ids.write({"manual_amount": 30})
+        inventory.month_plan_ids.write({"manual_amount": 50})
+        self.assertEqual(budget.total_revenue, 1200)
+        self.assertEqual(budget.expected_revenue, 600)
+        self.assertEqual(budget.total_cost, 360)
+        self.assertEqual(budget.total_cash_receipts, 840)
+        self.assertEqual(budget.total_cash_payments, 960)
+
+        self._approve(budget)
+        corporate = self.env["acme.corporate.budget"].sudo().create({
+            "company_id": self.env.company.id,
+            "fiscal_year": budget.fiscal_year,
+            "date_from": budget.date_from,
+            "date_to": budget.date_to,
+            "department_ids": [Command.set([department.id])],
+            "department_budget_ids": [Command.set([budget.id])],
+            "opening_cash_balance": 500,
+        })
+        self.env.flush_all()
+        cashflow = self.env["acme.corporate.budget.cashflow"].sudo().search([
+            ("corporate_budget_id", "=", corporate.id),
+        ], order="month_number")
+        self.assertEqual(len(cashflow), 12)
+        self.assertEqual(cashflow[0].period_name, "Jul 2026")
+        self.assertEqual(cashflow[0].planned_revenue, 100)
+        self.assertEqual(cashflow[0].opening_cash_balance, 500)
+        self.assertEqual(cashflow[0].net_cash_receipts, 70)
+        self.assertEqual(cashflow[0].cash_payments, 80)
+        self.assertEqual(cashflow[0].closing_cash_balance, 490)
+        self.assertEqual(cashflow[-1].closing_cash_balance, 380)
+
     def test_budget_line_generates_twelve_months_and_calculates_amount(self):
         department = self.env["hr.department"].create({"name": "ALD"})
         budget = self._create_budget(department)

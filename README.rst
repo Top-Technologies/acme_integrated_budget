@@ -36,6 +36,45 @@ amount is used. The Summary tab groups original budget,
 approved revision, revised budget, commitment, invoice, actual, remaining,
 and utilization amounts by plan type and category.
 
+Acme annual planning and workbook mapping
+------------------------------------------
+
+The module supports the Acme EFY planning layout (for example, 8 July 2026
+through 7 July 2027) without hard-coding a particular year. Prepare separate
+department budgets for the Electromechanical and Agriculture & Laboratory
+revenue channels. On each, enter Stock Sales and Project revenue as separate
+lines. Use one cost line per direct project/stock cost and link related lines
+with the same Planning Item Code, such as ``EMD-A``. Support departments such
+as Finance, HRM/Administration, Supply, Planning & ICT, Marketing, Legal, and
+Foreign Suppliers Development can prepare cost-only plans using the same
+monthly and approval workflow.
+
+For forecast revenue, select Pipeline / Planning, Bidding, or On Hold and set
+the probability. The annual expected revenue is probability weighted. When a
+project or sale is awarded, use **Create Awarded Plan Revision** from its
+forecast line; the new linked revision marks that item Awarded at 100% while
+preserving the approved original plan and its audit trail. Committed and
+awarded items are counted at 100%; Lost / Cancelled items count as zero.
+
+Revenue is planned on an accrual basis. For each month, set **Cash Timing**
+to Cash Follows Accrual Plan, Separate Cash Schedule, or Non-cash Item. Enter
+planned customer WHT separately: it reduces cash received but remains a tax
+credit and does not reduce revenue. Schedule advance, progress, final, and
+stock-sale collections in the month they are expected. Schedule supplier and
+payroll payments in the expected payment month. Mark inventory replenishment,
+capex, and other balance-sheet purchases **Cash Flow Only** so that they
+appear in cash flow but do not inflate operating expenses; recognize stock
+cost of sales separately when the stock is sold or consumed.
+
+Corporate Budget Consolidation includes monthly P&L, receipts, WHT credit,
+cash payments, net cash flow, and rolling opening/closing cash balances. Enter
+the verified opening cash balance before review. This provides the consolidated
+cash forecast alongside the workbook's revenue, direct cost, support cost,
+margin, and project/stock forecast views. The module does not automatically
+import the workbook file; map its rows into the budget line and monthly plan
+fields, then keep the workbook as the source/reference during the initial
+reconciliation.
+
 Corporate Consolidation
 -----------------------
 
@@ -108,3 +147,19 @@ actuals are not carried forward into the selected month. Manual actual
 adjustments are prorated for partial budget months. Variance is Planned minus
 Actual Spent. A positive cost variance is favorable, while a revenue variance
 is favorable when actual revenue exceeds plan.
+EFY 2019 demonstration dataset
+-------------------------------
+
+Installing this module automatically loads an EFY 2019 sample dataset for the
+current company. It includes 15 EMD projects, 13 ALD projects, monthly revenue,
+cost, receipt and payment schedules, 21 administration expense lines, three
+stock purchase plans, 336 ``Orders Received`` monthly entries, a corporate
+consolidation, and the original 17-sheet workbook as an attachment.
+
+The sample budgets are marked ``DEMO ONLY``. They are not management approvals
+or audited actuals. The workbook's Budget Summary and detailed Company Cash Flow
+show different net cash totals; the corporate demo follows the detailed cash
+flow schedule and records the discrepancy in Source Assumptions.
+
+Uninstalling the module removes the addon-owned sample budgets and workbook
+attachment. Department records reused from the company are retained.

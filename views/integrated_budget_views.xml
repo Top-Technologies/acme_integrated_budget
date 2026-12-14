@@ -130,19 +130,34 @@
                         <field name="assumptions"
                                readonly="state not in ('draft', 'returned')"/>
                     </group>
+                    <group string="Filter Budget Views" col="8">
+                        <field name="filter_plan_type"/>
+                        <field name="filter_category"/>
+                        <field name="filter_business_type"/>
+                        <field name="filter_cost_category"/>
+                        <button name="action_reset_view_filters" type="object"
+                                string="Reset Filters" class="btn-secondary"/>
+                    </group>
                     <notebook>
                         <page string="Budget Lines">
-                            <field name="line_ids"
-                                   readonly="state not in ('draft', 'returned')">
+                            <field name="filtered_line_ids"
+                                   readonly="state not in ('draft', 'returned')"
+                                   context="{'default_budget_id': id}">
                                 <list>
                                     <field name="sequence" widget="handle"/>
-                                    <field name="line_reference" readonly="1"/>
-                                    <field name="plan_type"/>
-                                    <field name="category"/>
-                                    <field name="business_type"/>
+                                    <field name="line_reference" readonly="1" width="75px"/>
+                                    <field name="plan_type" width="95px"/>
+                                    <field name="category" width="155px"/>
+                                    <field name="business_type" width="105px"/>
+                                    <field name="planning_item_code" optional="hide"/>
+                                    <field name="forecast_stage" optional="hide"/>
+                                    <field name="probability" widget="percentage" optional="hide"/>
+                                    <field name="expected_revenue" optional="hide"/>
+                                    <field name="cash_only" optional="hide"/>
                                     <field name="department_id" readonly="1"
                                            optional="hide"/>
-                                    <field name="department_analytic_account_id"/>
+                                    <field name="department_analytic_account_id"
+                                           width="125px" optional="hide"/>
                                     <field name="project_analytic_account_id"
                                            optional="hide"/>
                                     <field name="project_category_wbs"
@@ -151,7 +166,8 @@
                                     <field name="product_category_id"
                                            optional="hide"/>
                                     <field name="cost_category" optional="hide"/>
-                                    <field name="account_id"/>
+                                    <field name="account_id" width="100px"
+                                           optional="hide"/>
                                     <field name="account_code" readonly="1"
                                            optional="hide"/>
                                     <field name="account_name" readonly="1"
@@ -162,13 +178,25 @@
                                            optional="hide"/>
                                     <field name="contract_reference"
                                            optional="hide"/>
-                                    <field name="description"/>
+                                    <field name="description" width="260px"/>
                                     <field name="responsible_owner_id"
                                            optional="hide"/>
                                     <field name="notes" optional="hide"/>
-                                    <field name="annual_planned" sum="Annual Planned"/>
+                                    <field name="annual_planned" width="130px"
+                                           sum="Annual Planned"/>
+                                    <field name="used_amount" width="130px"
+                                           sum="Used Amount"/>
+                                    <field name="remaining_amount" width="140px"
+                                           sum="Remaining Amount"/>
                                 </list>
                                 <form string="Budget Line">
+                                    <header>
+                                        <button name="action_create_award_revision" type="object"
+                                                string="Create Awarded Plan Revision"
+                                                class="oe_highlight"
+                                                invisible="budget_id.state != 'approved' or plan_type != 'revenue' or forecast_stage not in ('pipeline', 'bidding', 'on_hold')"
+                                                groups="acme_integrated_budget.group_department_budget_user,acme_integrated_budget.group_corporate_budget"/>
+                                    </header>
                                     <sheet>
                                         <group>
                                             <group>
@@ -176,9 +204,16 @@
                                                 <field name="department_id" readonly="1"/>
                                                 <field name="description"/>
                                                 <field name="plan_type"/>
-                                                <field name="category"/>
+                        <field name="budget_category_id"
+                                                       options="{'no_create_edit': True}"/>
                                                 <field name="business_type"/>
-                                                <field name="cost_category"/>
+                                                <field name="planning_item_code"/>
+                                                <field name="forecast_stage" invisible="plan_type != 'revenue'"/>
+                                                <field name="probability" widget="percentage" invisible="plan_type != 'revenue'"/>
+                                                <field name="expected_revenue" readonly="1" invisible="plan_type != 'revenue'"/>
+                                                <field name="cash_only"/>
+                                                <field name="cost_category_id"
+                                                       options="{'no_create_edit': True}"/>
                                                 <field name="planning_basis"/>
                                                 <field name="responsible_owner_id"/>
                                             </group>
@@ -194,6 +229,9 @@
                                                 <field name="customer_id"/>
                                                 <field name="uom_id"/>
                                                 <field name="contract_reference"/>
+                                                <field name="crm_lead_id" invisible="plan_type != 'revenue'"/>
+                                                <field name="project_id" invisible="plan_type != 'revenue'"/>
+                                                <field name="sale_order_id" invisible="plan_type != 'revenue'"/>
                                             </group>
                                         </group>
                                         <field name="notes"/>
@@ -305,17 +343,22 @@
                             </field>
                         </page>
                         <page string="Monthly Planning">
-                            <field name="month_plan_ids"
+                            <field name="filtered_month_plan_ids"
                                    readonly="state not in ('draft', 'returned')">
                                 <list create="0" delete="0">
-                                    <field name="line_reference" readonly="1"/>
+                                    <field name="line_reference" readonly="1"
+                                           width="80px"/>
                                     <field name="description" string="Budget Line"
-                                           readonly="1"/>
+                                           readonly="1" width="360px"/>
+                                    <field name="plan_type" optional="hide"/>
+                                    <field name="category" optional="hide"/>
+                                    <field name="business_type" optional="hide"/>
                                     <field name="account_code" optional="hide"
                                            readonly="1"/>
                                     <field name="period_name" string="Month"
-                                           readonly="1"/>
+                                           readonly="1" width="110px"/>
                                     <field name="planned_amount" readonly="1"
+                                           width="145px"
                                            sum="Calculated Planned Amount"/>
                                 </list>
                                 <form string="Monthly Plan">
@@ -353,6 +396,14 @@
                                                         <field name="manual_amount"/>
                                                         <field name="planned_amount"
                                                                readonly="1"/>
+                                                        <field name="cash_schedule_basis"/>
+                                                        <field name="manual_cash_amount"
+                                                               invisible="cash_schedule_basis != 'manual'"/>
+                                                        <field name="planned_cash_amount" readonly="1"/>
+                                                        <field name="withholding_tax_amount"
+                                                               invisible="plan_type != 'revenue'"/>
+                                                        <field name="net_cash_receipt" readonly="1"
+                                                               invisible="plan_type != 'revenue'"/>
                                                     </group>
                                                 </group>
                                             </page>
@@ -405,39 +456,51 @@
                         <page string="Summary">
                             <group string="Operating Summary">
                                 <group>
-                                    <field name="total_revenue" widget="monetary"/>
-                                    <field name="total_direct_cost" widget="monetary"/>
-                                    <field name="gross_profit" widget="monetary"/>
+                                    <field name="filtered_total_revenue" widget="monetary"/>
+                                    <field name="filtered_total_direct_cost" widget="monetary"/>
+                                    <field name="filtered_gross_profit" widget="monetary"/>
                                 </group>
                                 <group>
-                                    <field name="total_operating_expense"
+                                    <field name="filtered_total_operating_expense"
                                            widget="monetary"/>
-                                    <field name="net_operating_result"
+                                    <field name="filtered_net_operating_result"
                                            widget="monetary"/>
-                                    <field name="net_result" widget="monetary"/>
+                                    <field name="filtered_net_result" widget="monetary"/>
                                 </group>
                             </group>
-                            <field name="category_summary_ids" readonly="1">
+                            <field name="filtered_category_summary_ids" readonly="1">
                                 <list create="0" delete="0">
-                                    <field name="plan_type"/>
-                                    <field name="category"/>
+                                    <field name="plan_type" width="90px"/>
+                                    <field name="category" width="150px"/>
+                                    <field name="cost_category" optional="hide"/>
+                                    <field name="business_type" width="100px"/>
                                     <field name="annual_planned"
+                                           width="115px"
                                            sum="Annual Planned"/>
+                                    <field name="used_amount" width="115px"
+                                           sum="Used Amount"/>
                                     <field name="approved_revision_amount"
+                                           width="110px" optional="hide"
                                            sum="Approved Revision"/>
                                     <field name="revised_budget"
+                                           width="115px"
                                            sum="Revised Budget"/>
                                     <field name="ordered_amount"
                                            string="Open Commitment"
+                                           width="115px" optional="hide"
                                            sum="Open Commitment"/>
                                     <field name="gross_order_value"
                                            optional="hide"
                                            sum="Gross Order Value"/>
                                     <field name="invoiced_amount"
+                                           width="110px" optional="hide"
                                            sum="Invoiced / Billed"/>
-                                    <field name="actual_amount" sum="Actual"/>
-                                    <field name="remaining_amount" sum="Remaining"/>
-                                    <field name="used_percent" widget="percentage"/>
+                                    <field name="actual_amount" width="105px"
+                                           sum="Actual"/>
+                                    <field name="remaining_amount" width="115px"
+                                           sum="Remaining"/>
+                                    <field name="used_percent" width="85px"
+                                           widget="percentage"/>
                                 </list>
                             </field>
                             <field name="revision_ids" readonly="1">
@@ -446,6 +509,83 @@
                                     <field name="version_number"/>
                                     <field name="state"/>
                                     <field name="create_date"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Income Statement">
+                            <group string="Filtered Income Statement">
+                                <group>
+                                    <field name="filtered_total_revenue" widget="monetary"/>
+                                    <field name="filtered_total_direct_cost" widget="monetary"/>
+                                    <field name="filtered_gross_profit" widget="monetary"/>
+                                </group>
+                                <group>
+                                    <field name="filtered_total_operating_expense"
+                                           widget="monetary"/>
+                                    <field name="filtered_net_operating_result"
+                                           widget="monetary"/>
+                                    <field name="filtered_net_result" widget="monetary"/>
+                                </group>
+                            </group>
+                            <field name="filtered_month_plan_ids" readonly="1">
+                                <list create="0" edit="0" delete="0"
+                                      default_order="period_date, line_reference">
+                                    <field name="period_name" string="Month" width="100px"/>
+                                    <field name="line_reference" width="75px"/>
+                                    <field name="description" string="Budget Line" width="240px"/>
+                                    <field name="plan_type" width="95px"/>
+                                    <field name="category" width="150px"/>
+                                    <field name="cost_category" optional="hide"/>
+                                    <field name="business_type" width="105px"/>
+                                    <field name="income_revenue" width="125px" sum="Revenue"/>
+                                    <field name="income_direct_cost" width="125px" sum="Direct Costs"/>
+                                    <field name="income_support_expense" width="135px" sum="Support Expense"/>
+                                    <field name="income_gross_profit" optional="hide" sum="Gross Profit"/>
+                                    <field name="income_operating_result" optional="hide" sum="Operating Result"/>
+                                    <field name="income_net_result" optional="hide" sum="Net Result"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Cash Flow">
+                            <group string="Filtered Cash Flow Totals">
+                                <group>
+                                    <field name="filtered_cash_receipts" widget="monetary"/>
+                                    <field name="filtered_cash_payments" widget="monetary"/>
+                                    <field name="filtered_net_cash_flow" widget="monetary"/>
+                                </group>
+                            </group>
+                            <field name="filtered_month_plan_ids" readonly="1">
+                                <list create="0" edit="0" delete="0"
+                                      default_order="period_date, line_reference">
+                                    <field name="period_name" string="Month" width="100px"/>
+                                    <field name="line_reference" width="75px"/>
+                                    <field name="description" string="Budget Line" width="240px"/>
+                                    <field name="plan_type" width="95px"/>
+                                    <field name="category" width="150px"/>
+                                    <field name="cost_category" optional="hide"/>
+                                    <field name="business_type" width="105px"/>
+                                    <field name="cash_receipts" width="125px" sum="Gross Receipts"/>
+                                    <field name="withholding_tax_amount" width="125px" sum="WHT Credit"/>
+                                    <field name="net_cash_receipt" width="125px" sum="Net Receipts"/>
+                                    <field name="cash_payments" width="125px" sum="Payments"/>
+                                    <field name="period_net_cash_flow" width="135px" sum="Net Cash Flow"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Orders Received" name="order_receipts">
+                            <div class="text-muted">Monthly contract bookings from the workbook's Orders Received sheet. These values are separate from accrual revenue recognition and customer cash receipts.</div>
+                            <field name="filtered_order_receipt_ids" readonly="1">
+                                <list create="0" edit="0" delete="0">
+                                    <field name="source_sheet" optional="hide"/>
+                                    <field name="source_row" optional="hide"/>
+                                    <field name="source_label" width="360px"/>
+                                    <field name="line_reference" width="85px"/>
+                                    <field name="plan_type" optional="hide"/>
+                                    <field name="category" optional="hide"/>
+                                    <field name="business_type" optional="hide"/>
+                                    <field name="period_name" width="110px"/>
+                                    <field name="amount" width="145px"
+                                           sum="Orders Received"/>
                                 </list>
                             </field>
                         </page>
@@ -518,8 +658,22 @@
                         <group string="Consolidated Result">
                             <field name="currency_id" readonly="1"/>
                             <field name="total_revenue" widget="monetary"/>
+                            <field name="expected_revenue" widget="monetary"/>
+                            <field name="total_direct_cost" widget="monetary"/>
+                            <field name="gross_profit" widget="monetary"/>
+                            <field name="total_operating_expense" widget="monetary"/>
+                            <field name="operating_profit" widget="monetary"/>
                             <field name="total_cost" widget="monetary"/>
                             <field name="net_result" widget="monetary"/>
+                            <field name="gross_margin_percent" widget="percentage"/>
+                            <field name="operating_margin_percent" widget="percentage"/>
+                        </group>
+                        <group string="Cash Position">
+                            <field name="opening_cash_balance" readonly="state != 'draft'" widget="monetary"/>
+                            <field name="total_cash_receipts" widget="monetary"/>
+                            <field name="total_cash_payments" widget="monetary"/>
+                            <field name="net_cash_flow" widget="monetary"/>
+                            <field name="closing_cash_balance" widget="monetary"/>
                         </group>
                     </group>
                     <notebook>
@@ -543,6 +697,30 @@
                                     <field name="state" widget="badge"/>
                                 </list>
                             </field>
+                        </page>
+                        <page string="Monthly Cash Flow">
+                            <field name="cashflow_report_ids" readonly="1">
+                                <list create="0" edit="0" delete="0"
+                                      decoration-danger="closing_cash_balance &lt; 0">
+                                    <field name="month_number" column_invisible="1"/>
+                                    <field name="period_name" string="Month"/>
+                                    <field name="planned_revenue" sum="Revenue"/>
+                                    <field name="direct_cost" sum="Direct Costs" optional="hide"/>
+                                    <field name="gross_profit" sum="Gross Profit" optional="hide"/>
+                                    <field name="support_expense" sum="Support Expenses" optional="hide"/>
+                                    <field name="operating_profit" sum="Operating Profit" optional="hide"/>
+                                    <field name="gross_cash_receipts" sum="Gross Receipts" optional="hide"/>
+                                    <field name="wht_credit" sum="WHT Credit" optional="hide"/>
+                                    <field name="net_cash_receipts" sum="Net Receipts"/>
+                                    <field name="cash_payments" sum="Payments"/>
+                                    <field name="net_cash_flow" sum="Net Cash Flow"/>
+                                    <field name="opening_cash_balance" optional="hide"/>
+                                    <field name="closing_cash_balance" sum="Closing Cash"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Source Assumptions" name="source_assumptions">
+                            <field name="source_assumptions" readonly="state != 'draft'" placeholder="Workbook assumptions, accounting basis, risks and source status..."/>
                         </page>
                     </notebook>
                 </sheet>

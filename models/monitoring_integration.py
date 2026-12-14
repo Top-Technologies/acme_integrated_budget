@@ -83,11 +83,11 @@ class BudgetMonthPlanIntegration(models.Model):
         def allocate_source(
             company_id, account_id, product_id, distribution, source_date,
             amount, metric, expected_plan_type=None, order_total_amount=None,
-            order_quantity=None, order_uom=None,
+            order_quantity=None, order_uom=None, source_budget_line=None,
         ):
             candidates = lines_by_company_account.get(
                 (company_id, account_id), ())
-            if not candidates or not source_date:
+            if (not source_budget_line and not candidates) or not source_date:
                 stats["unmatched_source_count"] += 1
                 return
 
@@ -99,6 +99,63 @@ class BudgetMonthPlanIntegration(models.Model):
                 grouped_by_budget[line.budget_id.id].append(line)
 
             matched = False
+
+            def apply_match(line, share):
+                nonlocal matched
+                month_plan = self._get_month_plan_for_date(
+                    line, source_date)
+                if not month_plan:
+                    return
+                if metric in (
+                        "integrated_actual_amount",
+                        "integrated_invoiced_amount"):
+                    signed_amount = (
+                        -amount if line.plan_type == "revenue" else amount)
+                else:
+                    signed_amount = amount
+                amounts[month_plan.id][metric] += signed_amount * share
+                if order_total_amount is not None:
+                    amounts[month_plan.id][
+                        "integrated_order_total_amount"
+                    ] += order_total_amount * share
+                if order_quantity is not None:
+                    target_uom = (
+                        line.uom_id
+                        or (line.product_id and line.product_id.uom_id))
+                    if (not target_uom
+                            and amounts[month_plan.id][
+                                "integrated_ordered_uom_id"]):
+                        target_uom = self.env["uom.uom"].browse(
+                            amounts[month_plan.id][
+                                "integrated_ordered_uom_id"])
+                    if not target_uom:
+                        target_uom = order_uom
+                    if (not order_uom or not target_uom
+                            or _uom_root_id(order_uom) !=
+                            _uom_root_id(target_uom)):
+                        unmapped_quantity_line_ids.add(line.id)
+                    else:
+                        amounts[month_plan.id][
+                            "integrated_ordered_uom_id"
+                        ] = target_uom.id
+                        quantity = order_uom._compute_quantity(
+                            order_quantity, target_uom, round=False)
+                        amounts[month_plan.id][
+                            "integrated_ordered_quantity"
+                        ] += quantity * share
+                matched = True
+
+            if source_budget_line:
+                if (source_budget_line.company_id.id != company_id
+                        or (expected_plan_type and
+                            source_budget_line.plan_type != expected_plan_type)):
+                    stats["unmatched_source_count"] += 1
+                    return
+                apply_match(source_budget_line, 1.0)
+                if not matched:
+                    stats["unmatched_source_count"] += 1
+                return
+
             for analytic_ids, share in _analytic_distribution_shares(
                     distribution):
                 for budget_lines in grouped_by_budget.values():
@@ -129,50 +186,7 @@ class BudgetMonthPlanIntegration(models.Model):
                     if not matching:
                         continue
 
-                    line = matching[0]
-                    month_plan = self._get_month_plan_for_date(
-                        line, source_date)
-                    if not month_plan:
-                        continue
-                    if metric in (
-                            "integrated_actual_amount",
-                            "integrated_invoiced_amount"):
-                        signed_amount = (
-                            -amount if line.plan_type == "revenue"
-                            else amount)
-                    else:
-                        signed_amount = amount
-                    amounts[month_plan.id][metric] += signed_amount * share
-                    if order_total_amount is not None:
-                        amounts[month_plan.id][
-                            "integrated_order_total_amount"
-                        ] += order_total_amount * share
-                    if order_quantity is not None:
-                        target_uom = (
-                            line.uom_id
-                            or (line.product_id and line.product_id.uom_id))
-                        if (not target_uom
-                                and amounts[month_plan.id][
-                                    "integrated_ordered_uom_id"]):
-                            target_uom = self.env["uom.uom"].browse(
-                                amounts[month_plan.id][
-                                    "integrated_ordered_uom_id"])
-                        if not target_uom:
-                            target_uom = order_uom
-                        if (not order_uom or not target_uom
-                                or _uom_root_id(order_uom) !=
-                                _uom_root_id(target_uom)):
-                            unmapped_quantity_line_ids.add(line.id)
-                        else:
-                            amounts[month_plan.id][
-                                "integrated_ordered_uom_id"
-                            ] = target_uom.id
-                            quantity = order_uom._compute_quantity(
-                                order_quantity, target_uom, round=False)
-                            amounts[month_plan.id][
-                                "integrated_ordered_quantity"
-                            ] += quantity * share
-                    matched = True
+                    apply_match(matching[0], share)
             if not matched:
                 stats["unmatched_source_count"] += 1
 
@@ -181,7 +195,6 @@ class BudgetMonthPlanIntegration(models.Model):
         if account_ids:
             move_lines = AccountMoveLine.search([
                 ("company_id", "in", company_ids),
-                ("account_id", "in", account_ids),
                 ("parent_state", "=", "posted"),
                 ("date", ">=", date_from),
                 ("date", "<=", date_to),
@@ -190,6 +203,9 @@ class BudgetMonthPlanIntegration(models.Model):
                     "non_deductible_product",
                     "non_deductible_product_total",
                 )),
+                "|",
+                ("account_id", "in", account_ids),
+                ("budget_line_id", "!=", False),
             ])
             for move_line in move_lines:
                 distribution = move_line.analytic_distribution
@@ -201,6 +217,7 @@ class BudgetMonthPlanIntegration(models.Model):
                     move_line.date,
                     move_line.balance,
                     "integrated_actual_amount",
+                    source_budget_line=move_line.budget_line_id,
                 )
                 move_type = move_line.move_type
                 if move_type in (
@@ -220,6 +237,7 @@ class BudgetMonthPlanIntegration(models.Model):
                     move_line.balance,
                     "integrated_invoiced_amount",
                     expected_plan_type=plan_type,
+                    source_budget_line=move_line.budget_line_id,
                 )
 
         def order_account(order_line, account_type, invoice_types):
@@ -251,7 +269,7 @@ class BudgetMonthPlanIntegration(models.Model):
         SaleLine = self.env["sale.order.line"].sudo()
         sale_lines = SaleLine.search([
             ("company_id", "in", company_ids),
-            ("state", "=", "sale"),
+            ("state", "in", ("sale", "done")),
             ("display_type", "=", False),
             ("product_id", "!=", False),
             "|",
@@ -264,7 +282,7 @@ class BudgetMonthPlanIntegration(models.Model):
         for sale_line in sale_lines:
             account = order_account(
                 sale_line, "income", ("out_invoice", "out_refund"))
-            if not account:
+            if not account and not sale_line.budget_line_id:
                 continue
             order = sale_line.order_id
             source_date = fields.Date.to_date(
@@ -289,6 +307,7 @@ class BudgetMonthPlanIntegration(models.Model):
                 order_total_amount=order_total_amount,
                 order_quantity=sale_line.product_uom_qty,
                 order_uom=sale_line.product_uom_id,
+                source_budget_line=sale_line.budget_line_id,
             )
 
         PurchaseLine = self.env["purchase.order.line"].sudo()
@@ -303,7 +322,7 @@ class BudgetMonthPlanIntegration(models.Model):
         for purchase_line in purchase_lines:
             account = order_account(
                 purchase_line, "expense", ("in_invoice", "in_refund"))
-            if not account:
+            if not account and not purchase_line.budget_line_id:
                 continue
             source_date = fields.Date.to_date(purchase_line.date_planned)
             if not source_date or not date_from <= source_date <= date_to:
@@ -339,6 +358,7 @@ class BudgetMonthPlanIntegration(models.Model):
                 order_total_amount=order_total_amount,
                 order_quantity=purchase_line.product_qty,
                 order_uom=purchase_line.product_uom_id,
+                source_budget_line=purchase_line.budget_line_id,
             )
 
         stats["unmapped_quantity_line_count"] = len(
@@ -501,7 +521,7 @@ class SaleOrderBudgetIntegration(models.Model):
         result = super().write(vals)
         if {"commitment_date", "date_order"} & set(vals):
             self.filtered(
-                lambda order: order.state == "sale"
+                lambda order: order.state in ("sale", "done")
             )._refresh_integrated_budget_figures()
         return result
 

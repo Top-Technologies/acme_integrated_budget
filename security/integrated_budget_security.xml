@@ -26,56 +26,50 @@
                eval="[(4, ref('base.group_system'))]"/>
     </record>
 
-    <!-- Department users: own department records -->
-    <record id="department_budget_user_rule" model="ir.rule">
-        <field name="name">Department users: own budgets</field>
+    <record id="department_budget_rule" model="ir.rule">
+        <field name="name">Department users: own budgets and lines</field>
         <field name="model_id" ref="model_acme_department_budget"/>
         <field name="groups" eval="[(4, ref('group_department_budget_user'))]"/>
-        <field name="domain_force">[
-            ('company_id', 'in', company_ids),
-            ('department_id.budget_user_ids', 'in', [user.id])
-        ]</field>
+        <field name="domain_force">[('company_id', 'in', company_ids), ('department_id.budget_user_ids', 'in', [user.id])]</field>
     </record>
-    <record id="department_budget_line_user_rule" model="ir.rule">
+    <record id="department_budget_line_rule" model="ir.rule">
         <field name="name">Department users: own budget lines</field>
         <field name="model_id" ref="model_acme_department_budget_line"/>
         <field name="groups" eval="[(4, ref('group_department_budget_user'))]"/>
-        <field name="domain_force">[
-            ('company_id', 'in', company_ids),
-            ('budget_id.department_id.budget_user_ids', 'in', [user.id])
-        ]</field>
+        <field name="domain_force">[('company_id', 'in', company_ids), ('department_id.budget_user_ids', 'in', [user.id])]</field>
     </record>
-    <record id="department_month_plan_user_rule" model="ir.rule">
+    <record id="sales_budget_line_lookup_rule" model="ir.rule">
+        <field name="name">Sales users: approved budget line lookup</field>
+        <field name="model_id" ref="model_acme_department_budget_line"/>
+        <field name="groups" eval="[(4, ref('sales_team.group_sale_salesman'))]"/>
+        <field name="domain_force">[('company_id', 'in', company_ids), ('budget_id.state', '=', 'approved')]</field>
+    </record>
+    <record id="purchase_budget_line_lookup_rule" model="ir.rule">
+        <field name="name">Purchase users: approved budget line lookup</field>
+        <field name="model_id" ref="model_acme_department_budget_line"/>
+        <field name="groups" eval="[(4, ref('purchase.group_purchase_user'))]"/>
+        <field name="domain_force">[('company_id', 'in', company_ids), ('budget_id.state', '=', 'approved')]</field>
+    </record>
+    <record id="department_month_plan_rule" model="ir.rule">
         <field name="name">Department users: own monthly plans</field>
         <field name="model_id" ref="model_acme_budget_month_plan"/>
         <field name="groups" eval="[(4, ref('group_department_budget_user'))]"/>
-        <field name="domain_force">[
-            ('company_id', 'in', company_ids),
-            ('budget_id.department_id.budget_user_ids', 'in', [user.id])
-        ]</field>
+        <field name="domain_force">[('company_id', 'in', company_ids), ('department_id.budget_user_ids', 'in', [user.id])]</field>
     </record>
-    <record id="department_budget_report_user_rule" model="ir.rule">
-        <field name="name">Department users: own budget reports</field>
+    <record id="department_report_rule" model="ir.rule">
+        <field name="name">Department users: own reports</field>
         <field name="model_id" ref="model_acme_budget_department_report"/>
         <field name="groups" eval="[(4, ref('group_department_budget_user'))]"/>
-        <field name="domain_force">[
-            ('company_id', 'in', company_ids),
-            ('department_id.budget_user_ids', 'in', [user.id])
-        ]</field>
+        <field name="domain_force">[('company_id', 'in', company_ids), ('department_id.budget_user_ids', 'in', [user.id])]</field>
     </record>
-    <record id="department_budget_category_summary_user_rule" model="ir.rule">
-        <field name="name">Department users: own category summaries</field>
+    <record id="department_summary_rule" model="ir.rule">
+        <field name="name">Department users: own summaries</field>
         <field name="model_id" ref="model_acme_budget_category_summary"/>
         <field name="groups" eval="[(4, ref('group_department_budget_user'))]"/>
-        <field name="domain_force">[
-            ('company_id', 'in', company_ids),
-            ('department_id.budget_user_ids', 'in', [user.id])
-        ]</field>
+        <field name="domain_force">[('company_id', 'in', company_ids), ('department_id.budget_user_ids', 'in', [user.id])]</field>
     </record>
-
-    <!-- Corporate office: company-scoped records -->
     <record id="corporate_department_budget_rule" model="ir.rule">
-        <field name="name">Corporate office: company budgets</field>
+        <field name="name">Corporate office: company budgets and lines</field>
         <field name="model_id" ref="model_acme_department_budget"/>
         <field name="groups" eval="[(4, ref('group_corporate_budget'))]"/>
         <field name="domain_force">[('company_id', 'in', company_ids)]</field>
@@ -92,14 +86,14 @@
         <field name="groups" eval="[(4, ref('group_corporate_budget'))]"/>
         <field name="domain_force">[('company_id', 'in', company_ids)]</field>
     </record>
-    <record id="corporate_budget_report_rule" model="ir.rule">
-        <field name="name">Corporate office: company budget reports</field>
+    <record id="corporate_department_report_rule" model="ir.rule">
+        <field name="name">Corporate office: company reports</field>
         <field name="model_id" ref="model_acme_budget_department_report"/>
         <field name="groups" eval="[(4, ref('group_corporate_budget'))]"/>
         <field name="domain_force">[('company_id', 'in', company_ids)]</field>
     </record>
-    <record id="corporate_budget_category_summary_rule" model="ir.rule">
-        <field name="name">Corporate office: company category summaries</field>
+    <record id="corporate_category_summary_rule" model="ir.rule">
+        <field name="name">Corporate office: company summaries</field>
         <field name="model_id" ref="model_acme_budget_category_summary"/>
         <field name="groups" eval="[(4, ref('group_corporate_budget'))]"/>
         <field name="domain_force">[('company_id', 'in', company_ids)]</field>
@@ -110,14 +104,20 @@
         <field name="groups" eval="[(4, ref('group_corporate_budget'))]"/>
         <field name="domain_force">[('company_id', 'in', company_ids)]</field>
     </record>
-    <record id="corporate_budget_variance_analysis_rule" model="ir.rule">
-        <field name="name">Corporate office: company budget analyses</field>
+    <record id="corporate_cashflow_rule" model="ir.rule">
+        <field name="name">Corporate office: consolidated cash flow</field>
+        <field name="model_id" ref="model_acme_corporate_budget_cashflow"/>
+        <field name="groups" eval="[(4, ref('group_corporate_budget'))]"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+    <record id="corporate_variance_rule" model="ir.rule">
+        <field name="name">Corporate office: company variance analyses</field>
         <field name="model_id" ref="model_acme_budget_variance_analysis"/>
         <field name="groups" eval="[(4, ref('group_corporate_budget'))]"/>
         <field name="domain_force">[('company_id', 'in', company_ids)]</field>
     </record>
-    <record id="corporate_budget_variance_analysis_line_rule" model="ir.rule">
-        <field name="name">Corporate office: company budget analysis lines</field>
+    <record id="corporate_variance_line_rule" model="ir.rule">
+        <field name="name">Corporate office: company variance lines</field>
         <field name="model_id" ref="model_acme_budget_variance_analysis_line"/>
         <field name="groups" eval="[(4, ref('group_corporate_budget'))]"/>
         <field name="domain_force">[('company_id', 'in', company_ids)]</field>

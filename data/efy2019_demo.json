@@ -1,0 +1,4776 @@
+{
+  "source_workbook": "AcmeEngTrading_Plan_EFY2019_2026-09-18.xlsx",
+  "source_date": "2026-09-18",
+  "date_from": "2026-07-08",
+  "date_to": "2027-07-07",
+  "fiscal_year": "2026/27 (Demo)",
+  "opening_cash": 56000,
+  "months": [
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec",
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun"
+  ],
+  "departments": {
+    "EMD": {
+      "projects": [
+        {
+          "code": "EMD-A",
+          "source_code": "EMD-A",
+          "description": "Stock Sales: Booster Pumps",
+          "status": "Planning",
+          "business_type": "stock",
+          "category": "1.4 Stock Sales",
+          "client": "Customer",
+          "work_type": "",
+          "contract_value": 517400.0,
+          "metadata_row": 13,
+          "revenue_row": 14,
+          "revenue": [
+            25.7,
+            22.2,
+            22.2,
+            43.1,
+            43.1,
+            43.1,
+            78.0,
+            78.0,
+            78.0,
+            43.1,
+            25.7,
+            15.2
+          ],
+          "receipts": [
+            25.7,
+            22.2,
+            22.2,
+            43.1,
+            43.1,
+            43.1,
+            78.0,
+            78.0,
+            78.0,
+            43.1,
+            25.7,
+            15.2
+          ],
+          "receipt_rows": [
+            19
+          ],
+          "costs": [
+            {
+              "category": "Materials (Stock)",
+              "source_row": 16,
+              "monthly": [
+                18.247,
+                15.762,
+                15.762,
+                30.601,
+                30.601,
+                30.601,
+                55.38,
+                55.38,
+                55.38,
+                30.601,
+                18.247,
+                10.792
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": null,
+              "cash_basis": "noncash"
+            }
+          ],
+          "orders_received": {
+            "source_row": 16,
+            "label": "[Sales]  Stock Sales: Booster Pumps",
+            "monthly": [
+              25.7,
+              22.2,
+              22.2,
+              43.1,
+              43.1,
+              43.1,
+              78.0,
+              78.0,
+              78.0,
+              43.1,
+              25.7,
+              15.2
+            ]
+          }
+        },
+        {
+          "code": "EMD-B",
+          "source_code": "EMD-B",
+          "description": "Stock Sales: Adele",
+          "status": "Planning",
+          "business_type": "stock",
+          "category": "1.4 Stock Sales",
+          "client": "Customer",
+          "work_type": "",
+          "contract_value": 29132000.0,
+          "metadata_row": 24,
+          "revenue_row": 25,
+          "revenue": [
+            326.0,
+            0.0,
+            1087.0,
+            0.0,
+            2174.0,
+            5435.0,
+            5435.0,
+            5435.0,
+            5435.0,
+            2174.0,
+            1087.0,
+            544.0
+          ],
+          "receipts": [
+            326.0,
+            0.0,
+            1087.0,
+            0.0,
+            2174.0,
+            5435.0,
+            5435.0,
+            5435.0,
+            5435.0,
+            2174.0,
+            1087.0,
+            544.0
+          ],
+          "receipt_rows": [
+            30
+          ],
+          "costs": [
+            {
+              "category": "Materials (Stock)",
+              "source_row": 27,
+              "monthly": [
+                244.5,
+                0.0,
+                815.25,
+                0.0,
+                1630.5,
+                4076.25,
+                4076.25,
+                4076.25,
+                4076.25,
+                1630.5,
+                815.25,
+                408.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": null,
+              "cash_basis": "noncash"
+            }
+          ],
+          "orders_received": {
+            "source_row": 17,
+            "label": "[Sales]  Stock Sales: Adele",
+            "monthly": [
+              326.0,
+              0.0,
+              1087.0,
+              0.0,
+              2174.0,
+              5435.0,
+              5435.0,
+              5435.0,
+              5435.0,
+              2174.0,
+              1087.0,
+              544.0
+            ]
+          }
+        },
+        {
+          "code": "EMD-C",
+          "source_code": "EMD-C",
+          "description": "Stock Sales: Solar Power (Energy)",
+          "status": "Planning",
+          "business_type": "stock",
+          "category": "1.4 Stock Sales",
+          "client": "Customer",
+          "work_type": "",
+          "contract_value": 17500000.0,
+          "metadata_row": 35,
+          "revenue_row": 36,
+          "revenue": [
+            0.0,
+            0.0,
+            3500.0,
+            0.0,
+            3500.0,
+            0.0,
+            3500.0,
+            0.0,
+            3500.0,
+            0.0,
+            3500.0,
+            0.0
+          ],
+          "receipts": [
+            0.0,
+            0.0,
+            3500.0,
+            0.0,
+            3500.0,
+            0.0,
+            3500.0,
+            0.0,
+            3500.0,
+            0.0,
+            3500.0,
+            0.0
+          ],
+          "receipt_rows": [
+            41
+          ],
+          "costs": [
+            {
+              "category": "Materials (Local Purchase)",
+              "source_row": 38,
+              "monthly": [
+                0.0,
+                0.0,
+                2450.0,
+                0.0,
+                2450.0,
+                0.0,
+                2450.0,
+                0.0,
+                2450.0,
+                0.0,
+                2450.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                2450.0,
+                0.0,
+                2450.0,
+                0.0,
+                2450.0,
+                0.0,
+                2450.0,
+                0.0,
+                2450.0,
+                0.0
+              ],
+              "cash_row": 43,
+              "cash_basis": "manual"
+            }
+          ],
+          "orders_received": {
+            "source_row": 18,
+            "label": "[Sales]   Stock Sales: Solar Power (Energy)",
+            "monthly": [
+              0.0,
+              0.0,
+              3500.0,
+              0.0,
+              3500.0,
+              0.0,
+              3500.0,
+              0.0,
+              3500.0,
+              0.0,
+              3500.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "code": "EMD-O-01",
+          "source_code": "EMD-O",
+          "description": "Supply & Installation SolP",
+          "status": "Planning",
+          "business_type": "project",
+          "category": "1.3 Others (NGO, Private)",
+          "client": "Customer",
+          "work_type": "Solar Power System",
+          "contract_value": 15000000.0,
+          "metadata_row": 48,
+          "revenue_row": 49,
+          "revenue": [
+            0.0,
+            0.0,
+            7500.0,
+            7500.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            15000.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipt_rows": [
+            56
+          ],
+          "costs": [
+            {
+              "category": "Materials (Local Purchase)",
+              "source_row": 51,
+              "monthly": [
+                0.0,
+                0.0,
+                5400.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                5400.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 58,
+              "cash_basis": "manual"
+            },
+            {
+              "category": "Materials (Import Purchase)",
+              "source_row": 52,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                2700.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                2700.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 59,
+              "cash_basis": "manual"
+            },
+            {
+              "category": "Other Direct Costs",
+              "source_row": 53,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                900.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                900.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 60,
+              "cash_basis": "manual"
+            }
+          ],
+          "orders_received": {
+            "source_row": 19,
+            "label": "Supply & Installation SolP",
+            "monthly": [
+              0.0,
+              0.0,
+              15000.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "code": "EMD-E",
+          "source_code": "EMD-E",
+          "description": "MoWE/Ayun/Install/2025",
+          "status": "Planning",
+          "business_type": "project",
+          "category": "1.1 Federal Government Organizations",
+          "client": "Customer",
+          "work_type": "EM Works Power",
+          "contract_value": 7481000.0,
+          "metadata_row": 65,
+          "revenue_row": 66,
+          "revenue": [
+            0.0,
+            0.0,
+            0.0,
+            2244.3,
+            3740.5,
+            1496.2,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            7481.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipt_rows": [
+            73
+          ],
+          "costs": [
+            {
+              "category": "Materials (Local Purchase)",
+              "source_row": 68,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                1795.44,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                1795.44,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 75,
+              "cash_basis": "manual"
+            },
+            {
+              "category": "Materials (Import Purchase)",
+              "source_row": 69,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                897.72,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                897.72,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 76,
+              "cash_basis": "manual"
+            },
+            {
+              "category": "Other Direct Costs",
+              "source_row": 70,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                299.24,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                299.24,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 77,
+              "cash_basis": "manual"
+            }
+          ],
+          "orders_received": {
+            "source_row": 20,
+            "label": "MoWE/Ayun/Install/2025",
+            "monthly": [
+              0.0,
+              0.0,
+              0.0,
+              7481.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "code": "EMD-O-02",
+          "source_code": "EMD-O",
+          "description": "Supply & Installation SolP",
+          "status": "Planning",
+          "business_type": "project",
+          "category": "1.1 Federal Government Organizations",
+          "client": "Customer",
+          "work_type": "Solar Power System",
+          "contract_value": 23000000.0,
+          "metadata_row": 82,
+          "revenue_row": 83,
+          "revenue": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            13110.0,
+            0.0,
+            9890.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipts": [
+            0.0,
+            0.0,
+            4600.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            18400.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipt_rows": [
+            90,
+            91
+          ],
+          "costs": [
+            {
+              "category": "Materials (Local Purchase)",
+              "source_row": 85,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                9660.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                9660.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 93,
+              "cash_basis": "manual"
+            },
+            {
+              "category": "Materials (Import Purchase)",
+              "source_row": 86,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                4830.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                4830.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 94,
+              "cash_basis": "manual"
+            },
+            {
+              "category": "Other Direct Costs",
+              "source_row": 87,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1610.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1610.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 95,
+              "cash_basis": "manual"
+            }
+          ],
+          "orders_received": {
+            "source_row": 21,
+            "label": "Supply & Installation SolP",
+            "monthly": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              23000.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "code": "EMD-O-03",
+          "source_code": "EMD-O",
+          "description": "Supply & Installation SolP",
+          "status": "Planning",
+          "business_type": "project",
+          "category": "1.3 Others (NGO, Private)",
+          "client": "Customer",
+          "work_type": "Solar Power System",
+          "contract_value": 15000000.0,
+          "metadata_row": 100,
+          "revenue_row": 101,
+          "revenue": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            7500.0,
+            7500.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            15000.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipt_rows": [
+            108
+          ],
+          "costs": [
+            {
+              "category": "Materials (Local Purchase)",
+              "source_row": 103,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                6300.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                6300.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 110,
+              "cash_basis": "manual"
+            },
+            {
+              "category": "Materials (Import Purchase)",
+              "source_row": 104,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                3150.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                3150.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 111,
+              "cash_basis": "manual"
+            },
+            {
+              "category": "Other Direct Costs",
+              "source_row": 105,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1050.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1050.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 112,
+              "cash_basis": "manual"
+            }
+          ],
+          "orders_received": {
+            "source_row": 22,
+            "label": "Supply & Installation SolP",
+            "monthly": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              15000.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "code": "EMD-H",
+          "source_code": "EMD-H",
+          "description": "Supply & Installation of SolP",
+          "status": "Planning",
+          "business_type": "project",
+          "category": "1.2 Regional Government Organizations",
+          "client": "Customer",
+          "work_type": "Solar Power System",
+          "contract_value": 35000000.0,
+          "metadata_row": 117,
+          "revenue_row": 118,
+          "revenue": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            19950.0,
+            15050.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            7000.0,
+            0.0,
+            0.0,
+            28000.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipt_rows": [
+            125,
+            126
+          ],
+          "costs": [
+            {
+              "category": "Materials (Stock)",
+              "source_row": 120,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                12250.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": null,
+              "cash_basis": "noncash"
+            },
+            {
+              "category": "Materials (Local Purchase)",
+              "source_row": 121,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                9800.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                9800.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 129,
+              "cash_basis": "manual"
+            },
+            {
+              "category": "Other Direct Costs",
+              "source_row": 122,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                2450.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                2450.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 130,
+              "cash_basis": "manual"
+            }
+          ],
+          "orders_received": {
+            "source_row": 23,
+            "label": "Supply & Installation of SolP",
+            "monthly": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              35000.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "code": "EMD-O-04",
+          "source_code": "EMD-O",
+          "description": "Supply & Installation SolP",
+          "status": "Planning",
+          "business_type": "project",
+          "category": "1.3 Others (NGO, Private)",
+          "client": "Customer",
+          "work_type": "Solar Power System",
+          "contract_value": 105000000.0,
+          "metadata_row": 135,
+          "revenue_row": 136,
+          "revenue": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            69300.0,
+            30450.0,
+            5250.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            21000.0,
+            0.0,
+            84000.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipt_rows": [
+            143,
+            144
+          ],
+          "costs": [
+            {
+              "category": "Materials (Local Purchase)",
+              "source_row": 138,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                44100.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                44100.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 146,
+              "cash_basis": "manual"
+            },
+            {
+              "category": "Materials (Import Purchase)",
+              "source_row": 139,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                3307.5,
+                15435.0,
+                3307.5,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                3307.5,
+                15435.0,
+                3307.5,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 147,
+              "cash_basis": "manual"
+            },
+            {
+              "category": "Other Direct Costs",
+              "source_row": 140,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                7350.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                7350.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 148,
+              "cash_basis": "manual"
+            }
+          ],
+          "orders_received": {
+            "source_row": 24,
+            "label": "Supply & Installation SolP",
+            "monthly": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              105000.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "code": "EMD-O-05",
+          "source_code": "EMD-O",
+          "description": "Supply & Installation SolP",
+          "status": "Planning",
+          "business_type": "project",
+          "category": "1.1 Federal Government Organizations",
+          "client": "Customer",
+          "work_type": "Solar Power System",
+          "contract_value": 25000000.0,
+          "metadata_row": 153,
+          "revenue_row": 154,
+          "revenue": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            25000.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            5000.0,
+            0.0,
+            0.0,
+            0.0,
+            20000.0,
+            0.0,
+            0.0
+          ],
+          "receipt_rows": [
+            161,
+            162
+          ],
+          "costs": [
+            {
+              "category": "Materials (Stock)",
+              "source_row": 156,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                8750.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": null,
+              "cash_basis": "noncash"
+            },
+            {
+              "category": "Materials (Local Purchase)",
+              "source_row": 157,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                7000.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                7000.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 165,
+              "cash_basis": "manual"
+            },
+            {
+              "category": "Other Direct Costs",
+              "source_row": 158,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1750.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1750.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 166,
+              "cash_basis": "manual"
+            }
+          ],
+          "orders_received": {
+            "source_row": 25,
+            "label": "Supply & Installation SolP",
+            "monthly": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              25000.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "code": "EMD-N-01",
+          "source_code": "EMD-N",
+          "description": "Supply & Installation EM",
+          "status": "Planning",
+          "business_type": "project",
+          "category": "1.2 Regional Government Organizations",
+          "client": "Customer",
+          "work_type": "EM Works Power",
+          "contract_value": 32000000.0,
+          "metadata_row": 171,
+          "revenue_row": 172,
+          "revenue": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            30080.0,
+            1920.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipts": [
+            0.0,
+            0.0,
+            0.0,
+            6400.0,
+            0.0,
+            0.0,
+            25600.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipt_rows": [
+            179,
+            180
+          ],
+          "costs": [
+            {
+              "category": "Materials (Stock)",
+              "source_row": 174,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                11200.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": null,
+              "cash_basis": "noncash"
+            },
+            {
+              "category": "Materials (Local Purchase)",
+              "source_row": 175,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                8960.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                8960.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 183,
+              "cash_basis": "manual"
+            },
+            {
+              "category": "Other Direct Costs",
+              "source_row": 176,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                2240.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                2240.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 184,
+              "cash_basis": "manual"
+            }
+          ],
+          "orders_received": {
+            "source_row": 26,
+            "label": "Supply & Installation EM",
+            "monthly": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              32000.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "code": "EMD-O-06",
+          "source_code": "EMD-O",
+          "description": "Supply & Installation SolP",
+          "status": "Planning",
+          "business_type": "project",
+          "category": "1.3 Others (NGO, Private)",
+          "client": "Customer",
+          "work_type": "Solar Power System",
+          "contract_value": 15000000.0,
+          "metadata_row": 189,
+          "revenue_row": 190,
+          "revenue": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            7500.0,
+            7500.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            15000.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipt_rows": [
+            197
+          ],
+          "costs": [
+            {
+              "category": "Materials (Stock)",
+              "source_row": 192,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                5250.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": null,
+              "cash_basis": "noncash"
+            },
+            {
+              "category": "Materials (Local Purchase)",
+              "source_row": 193,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                4200.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                4200.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 200,
+              "cash_basis": "manual"
+            },
+            {
+              "category": "Other Direct Costs",
+              "source_row": 194,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1050.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1050.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 201,
+              "cash_basis": "manual"
+            }
+          ],
+          "orders_received": {
+            "source_row": 27,
+            "label": "Supply & Installation SolP",
+            "monthly": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              15000.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "code": "EMD-M",
+          "source_code": "EMD-M",
+          "description": "Installation of SolP",
+          "status": "Planning",
+          "business_type": "project",
+          "category": "1.1 Federal Government Organizations",
+          "client": "Customer",
+          "work_type": "Solar Power System",
+          "contract_value": 60000000.0,
+          "metadata_row": 206,
+          "revenue_row": 207,
+          "revenue": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            25200.0,
+            20400.0,
+            14400.0,
+            0.0,
+            0.0
+          ],
+          "receipts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            12000.0,
+            40200.0,
+            7800.0,
+            0.0,
+            0.0
+          ],
+          "receipt_rows": [
+            213,
+            214,
+            215
+          ],
+          "costs": [
+            {
+              "category": "Materials (Local Purchase)",
+              "source_row": 209,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                21000.0,
+                0.0,
+                4200.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                21000.0,
+                0.0,
+                4200.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 217,
+              "cash_basis": "manual"
+            },
+            {
+              "category": "Other Direct Costs",
+              "source_row": 210,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                5040.0,
+                11760.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                5040.0,
+                11760.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 218,
+              "cash_basis": "manual"
+            }
+          ],
+          "orders_received": {
+            "source_row": 28,
+            "label": "Installation of SolP",
+            "monthly": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              60000.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "code": "EMD-N-02",
+          "source_code": "EMD-N",
+          "description": "Supply & Installation EM",
+          "status": "Planning",
+          "business_type": "project",
+          "category": "1.2 Regional Government Organizations",
+          "client": "Customer",
+          "work_type": "EM Works Power",
+          "contract_value": 35000000.0,
+          "metadata_row": 223,
+          "revenue_row": 224,
+          "revenue": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            7000.0,
+            12250.0,
+            12250.0,
+            3500.0,
+            0.0
+          ],
+          "receipts": [
+            0.0,
+            0.0,
+            0.0,
+            7000.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            3500.0
+          ],
+          "receipt_rows": [
+            231,
+            232
+          ],
+          "costs": [
+            {
+              "category": "Materials (Stock)",
+              "source_row": 226,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                12250.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": null,
+              "cash_basis": "noncash"
+            },
+            {
+              "category": "Materials (Local Purchase)",
+              "source_row": 227,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                2964.5,
+                3552.5,
+                3283.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                2964.5,
+                3552.5,
+                3283.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 235,
+              "cash_basis": "manual"
+            },
+            {
+              "category": "Other Direct Costs",
+              "source_row": 228,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                2450.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                2450.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 236,
+              "cash_basis": "manual"
+            }
+          ],
+          "orders_received": {
+            "source_row": 29,
+            "label": "Supply & Installation EM",
+            "monthly": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              35000.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "code": "EMD-O-07",
+          "source_code": "EMD-O",
+          "description": "Supply & Installation SolP",
+          "status": "Planning",
+          "business_type": "project",
+          "category": "1.2 Regional Government Organizations",
+          "client": "Customer",
+          "work_type": "Solar Power System",
+          "contract_value": 77000000.0,
+          "metadata_row": 241,
+          "revenue_row": 242,
+          "revenue": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            44660.0,
+            32340.0,
+            0.0
+          ],
+          "receipts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            14630.0,
+            0.0,
+            0.0,
+            62370.0
+          ],
+          "receipt_rows": [
+            249,
+            250
+          ],
+          "costs": [
+            {
+              "category": "Materials (Stock)",
+              "source_row": 244,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                26950.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": null,
+              "cash_basis": "noncash"
+            },
+            {
+              "category": "Materials (Local Purchase)",
+              "source_row": 245,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                21560.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                21560.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 253,
+              "cash_basis": "manual"
+            },
+            {
+              "category": "Other Direct Costs",
+              "source_row": 246,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                5390.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                5390.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 254,
+              "cash_basis": "manual"
+            }
+          ],
+          "orders_received": {
+            "source_row": 30,
+            "label": "Supply & Installation SolP",
+            "monthly": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              77000.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ]
+    },
+    "ALD": {
+      "projects": [
+        {
+          "code": "ALD-A",
+          "source_code": "ALD-A",
+          "description": "Stock Sales: Laboratory (Material testing, laboratory equipment, scientific instruments)",
+          "status": "Planning",
+          "business_type": "stock",
+          "category": "1.4 Stock Sales",
+          "client": "Customer",
+          "work_type": "",
+          "contract_value": 1660000.0,
+          "metadata_row": 13,
+          "revenue_row": 14,
+          "revenue": [
+            90.0,
+            95.0,
+            95.0,
+            100.0,
+            100.0,
+            150.0,
+            200.0,
+            150.0,
+            150.0,
+            180.0,
+            200.0,
+            150.0
+          ],
+          "receipts": [
+            90.0,
+            95.0,
+            95.0,
+            100.0,
+            100.0,
+            150.0,
+            200.0,
+            150.0,
+            150.0,
+            180.0,
+            200.0,
+            150.0
+          ],
+          "receipt_rows": [
+            19
+          ],
+          "costs": [
+            {
+              "category": "Materials (Stock)",
+              "source_row": 16,
+              "monthly": [
+                63.0,
+                66.5,
+                66.5,
+                70.0,
+                70.0,
+                105.0,
+                140.0,
+                105.0,
+                105.0,
+                126.0,
+                140.0,
+                105.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": null,
+              "cash_basis": "noncash"
+            }
+          ],
+          "orders_received": {
+            "source_row": 34,
+            "label": "[Sales]  Stock Sales: Laboratory (Material testing, laboratory equipment, scientific instruments)",
+            "monthly": [
+              90.0,
+              95.0,
+              95.0,
+              100.0,
+              100.0,
+              150.0,
+              200.0,
+              150.0,
+              150.0,
+              180.0,
+              200.0,
+              150.0
+            ]
+          }
+        },
+        {
+          "code": "ALD-B",
+          "source_code": "ALD-B",
+          "description": "Stock Sales: Agriculture (irrigation, sprinklers, greenhouses, landscaping, drip systems)",
+          "status": "Planning",
+          "business_type": "stock",
+          "category": "1.4 Stock Sales",
+          "client": "Customer",
+          "work_type": "",
+          "contract_value": 2075000.0,
+          "metadata_row": 24,
+          "revenue_row": 25,
+          "revenue": [
+            70.0,
+            75.0,
+            85.0,
+            85.0,
+            90.0,
+            100.0,
+            200.0,
+            250.0,
+            300.0,
+            350.0,
+            270.0,
+            200.0
+          ],
+          "receipts": [
+            70.0,
+            75.0,
+            85.0,
+            85.0,
+            90.0,
+            100.0,
+            200.0,
+            250.0,
+            300.0,
+            350.0,
+            270.0,
+            200.0
+          ],
+          "receipt_rows": [
+            30
+          ],
+          "costs": [
+            {
+              "category": "Materials (Stock)",
+              "source_row": 27,
+              "monthly": [
+                24.5,
+                26.25,
+                29.75,
+                29.75,
+                31.5,
+                35.0,
+                70.0,
+                87.5,
+                105.0,
+                122.5,
+                94.5,
+                70.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": null,
+              "cash_basis": "noncash"
+            }
+          ],
+          "orders_received": {
+            "source_row": 35,
+            "label": "[Sales]  Stock Sales: Agriculture (irrigation, sprinklers, greenhouses, landscaping, drip systems)",
+            "monthly": [
+              70.0,
+              75.0,
+              85.0,
+              85.0,
+              90.0,
+              100.0,
+              200.0,
+              250.0,
+              300.0,
+              350.0,
+              270.0,
+              200.0
+            ]
+          }
+        },
+        {
+          "code": "ALD-M-01",
+          "source_code": "ALD-M",
+          "description": "Supply & Installation of Laboratory & Material Testing Equipment",
+          "status": "Planning",
+          "business_type": "project",
+          "category": "1.1 Federal Government Organizations",
+          "client": "Customer",
+          "work_type": "Lab Equipment S&I",
+          "contract_value": 1000000.0,
+          "metadata_row": 35,
+          "revenue_row": 36,
+          "revenue": [
+            0.0,
+            0.0,
+            0.0,
+            700.0,
+            0.0,
+            300.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipts": [
+            0.0,
+            700.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            300.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipt_rows": [
+            41,
+            42
+          ],
+          "costs": [
+            {
+              "category": "Other Direct Costs",
+              "source_row": 38,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                369.2,
+                0.0,
+                30.8,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                369.2,
+                0.0,
+                30.8,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 44,
+              "cash_basis": "manual"
+            }
+          ],
+          "orders_received": {
+            "source_row": 36,
+            "label": "Supply & Installation of Laboratory & Material Testing Equipment",
+            "monthly": [
+              0.0,
+              0.0,
+              1000.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "code": "ALD-H-01",
+          "source_code": "ALD-H",
+          "description": "LAB-SI",
+          "status": "Planning",
+          "business_type": "project",
+          "category": "1.3 Others (NGO, Private)",
+          "client": "Customer",
+          "work_type": "Lab Equipment S&I",
+          "contract_value": 3500000.0,
+          "metadata_row": 49,
+          "revenue_row": 50,
+          "revenue": [
+            0.0,
+            0.0,
+            3500.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipts": [
+            0.0,
+            0.0,
+            3500.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipt_rows": [
+            55
+          ],
+          "costs": [
+            {
+              "category": "Other Direct Costs",
+              "source_row": 52,
+              "monthly": [
+                0.0,
+                0.0,
+                350.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                350.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 57,
+              "cash_basis": "manual"
+            }
+          ],
+          "orders_received": {
+            "source_row": 37,
+            "label": "LAB-SI",
+            "monthly": [
+              0.0,
+              0.0,
+              3500.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "code": "ALD-I-01",
+          "source_code": "ALD-I",
+          "description": "IRR-I",
+          "status": "Planning",
+          "business_type": "project",
+          "category": "1.3 Others (NGO, Private)",
+          "client": "Customer",
+          "work_type": "Irrigation Installation",
+          "contract_value": 100000.0,
+          "metadata_row": 62,
+          "revenue_row": 63,
+          "revenue": [
+            0.0,
+            0.0,
+            80.0,
+            0.0,
+            20.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            20.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipt_rows": [
+            70
+          ],
+          "costs": [
+            {
+              "category": "Materials (Stock)",
+              "source_row": 65,
+              "monthly": [
+                0.0,
+                0.0,
+                24.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": null,
+              "cash_basis": "noncash"
+            },
+            {
+              "category": "Materials (Local Purchase)",
+              "source_row": 66,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                12.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                12.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 73,
+              "cash_basis": "manual"
+            },
+            {
+              "category": "Other Direct Costs",
+              "source_row": 67,
+              "monthly": [
+                0.0,
+                0.0,
+                4.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                4.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 74,
+              "cash_basis": "manual"
+            }
+          ],
+          "orders_received": {
+            "source_row": 38,
+            "label": "IRR-I",
+            "monthly": [
+              0.0,
+              0.0,
+              100.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "code": "ALD-F",
+          "source_code": "ALD-F",
+          "description": "ABP maintenance fee",
+          "status": "Planning",
+          "business_type": "project",
+          "category": "1.3 Others (NGO, Private)",
+          "client": "Customer",
+          "work_type": "Others",
+          "contract_value": 1200000.0,
+          "metadata_row": 79,
+          "revenue_row": 80,
+          "revenue": [
+            0.0,
+            0.0,
+            300.0,
+            0.0,
+            0.0,
+            300.0,
+            0.0,
+            0.0,
+            300.0,
+            0.0,
+            0.0,
+            300.0
+          ],
+          "receipts": [
+            0.0,
+            0.0,
+            300.0,
+            0.0,
+            0.0,
+            300.0,
+            0.0,
+            0.0,
+            300.0,
+            0.0,
+            0.0,
+            300.0
+          ],
+          "receipt_rows": [
+            85,
+            86,
+            87,
+            88
+          ],
+          "costs": [
+            {
+              "category": "Other Direct Costs",
+              "source_row": 82,
+              "monthly": [
+                0.0,
+                0.0,
+                0.12,
+                0.0,
+                0.0,
+                0.42,
+                0.0,
+                0.0,
+                0.36,
+                0.0,
+                0.0,
+                0.3
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.12,
+                0.0,
+                0.0,
+                0.42,
+                0.0,
+                0.0,
+                0.36,
+                0.0,
+                0.0,
+                0.3
+              ],
+              "cash_row": 90,
+              "cash_basis": "manual"
+            }
+          ],
+          "orders_received": {
+            "source_row": 39,
+            "label": "ABP maintenance fee",
+            "monthly": [
+              0.0,
+              0.0,
+              1200.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "code": "ALD-I-02",
+          "source_code": "ALD-I",
+          "description": "IRR-I",
+          "status": "Planning",
+          "business_type": "project",
+          "category": "1.3 Others (NGO, Private)",
+          "client": "Customer",
+          "work_type": "Irrigation Installation",
+          "contract_value": 700000.0,
+          "metadata_row": 95,
+          "revenue_row": 96,
+          "revenue": [
+            0.0,
+            0.0,
+            0.0,
+            490.0,
+            0.0,
+            0.0,
+            210.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipts": [
+            0.0,
+            0.0,
+            490.0,
+            0.0,
+            0.0,
+            210.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipt_rows": [
+            101,
+            102
+          ],
+          "costs": [
+            {
+              "category": "Other Direct Costs",
+              "source_row": 98,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                280.0,
+                0.0,
+                0.0,
+                70.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                280.0,
+                0.0,
+                0.0,
+                70.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 104,
+              "cash_basis": "manual"
+            }
+          ],
+          "orders_received": {
+            "source_row": 40,
+            "label": "IRR-I",
+            "monthly": [
+              0.0,
+              0.0,
+              0.0,
+              700.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "code": "ALD-H-02",
+          "source_code": "ALD-H",
+          "description": "LAB-SI",
+          "status": "Planning",
+          "business_type": "project",
+          "category": "1.3 Others (NGO, Private)",
+          "client": "Customer",
+          "work_type": "Lab Equipment S&I",
+          "contract_value": 420000.0,
+          "metadata_row": 109,
+          "revenue_row": 110,
+          "revenue": [
+            0.0,
+            0.0,
+            0.0,
+            420.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipts": [
+            0.0,
+            0.0,
+            0.0,
+            420.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipt_rows": [
+            116
+          ],
+          "costs": [
+            {
+              "category": "Materials (Import Purchase)",
+              "source_row": 112,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                168.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                168.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 118,
+              "cash_basis": "manual"
+            },
+            {
+              "category": "Other Direct Costs",
+              "source_row": 113,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                42.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                42.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 119,
+              "cash_basis": "manual"
+            }
+          ],
+          "orders_received": {
+            "source_row": 41,
+            "label": "LAB-SI",
+            "monthly": [
+              0.0,
+              0.0,
+              0.0,
+              420.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "code": "ALD-I-03",
+          "source_code": "ALD-I",
+          "description": "IRR-I",
+          "status": "Planning",
+          "business_type": "project",
+          "category": "1.2 Regional Government Organizations",
+          "client": "Customer",
+          "work_type": "Irrigation Installation",
+          "contract_value": 1000000.0,
+          "metadata_row": 124,
+          "revenue_row": 125,
+          "revenue": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            700.0,
+            0.0,
+            0.0,
+            0.0,
+            300.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipts": [
+            0.0,
+            0.0,
+            700.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            300.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipt_rows": [
+            131,
+            132
+          ],
+          "costs": [
+            {
+              "category": "Materials (Local Purchase)",
+              "source_row": 127,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                100.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                100.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 134,
+              "cash_basis": "manual"
+            },
+            {
+              "category": "Other Direct Costs",
+              "source_row": 128,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                400.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                400.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 135,
+              "cash_basis": "manual"
+            }
+          ],
+          "orders_received": {
+            "source_row": 42,
+            "label": "IRR-I",
+            "monthly": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1000.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "code": "ALD-J",
+          "source_code": "ALD-J",
+          "description": "Design, Supply, and Installation of Irrigation System",
+          "status": "Planning",
+          "business_type": "project",
+          "category": "1.1 Federal Government Organizations",
+          "client": "Customer",
+          "work_type": "Irrigation D,S&I",
+          "contract_value": 1500000.0,
+          "metadata_row": 140,
+          "revenue_row": 141,
+          "revenue": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1050.0,
+            0.0,
+            450.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1050.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            450.0,
+            0.0
+          ],
+          "receipt_rows": [
+            146,
+            147
+          ],
+          "costs": [
+            {
+              "category": "Other Direct Costs",
+              "source_row": 143,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                720.0,
+                0.0,
+                180.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                720.0,
+                0.0,
+                180.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 149,
+              "cash_basis": "manual"
+            }
+          ],
+          "orders_received": {
+            "source_row": 43,
+            "label": "Design, Supply, and Installation of Irrigation System",
+            "monthly": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1500.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "code": "ALD-K",
+          "source_code": "ALD-K",
+          "description": "River Monitoring Project",
+          "status": "Planning",
+          "business_type": "project",
+          "category": "1.1 Federal Government Organizations",
+          "client": "Customer",
+          "work_type": "Others",
+          "contract_value": 15000000.0,
+          "metadata_row": 154,
+          "revenue_row": 155,
+          "revenue": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            13500.0,
+            0.0,
+            0.0,
+            1500.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            13500.0,
+            0.0,
+            0.0,
+            1500.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "receipt_rows": [
+            161,
+            162
+          ],
+          "costs": [
+            {
+              "category": "Materials (Local Purchase)",
+              "source_row": 157,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1500.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1500.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 164,
+              "cash_basis": "manual"
+            },
+            {
+              "category": "Other Direct Costs",
+              "source_row": 158,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                6000.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                6000.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 165,
+              "cash_basis": "manual"
+            }
+          ],
+          "orders_received": {
+            "source_row": 44,
+            "label": "River Monitoring Project",
+            "monthly": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              15000.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "code": "ALD-L",
+          "source_code": "ALD-L",
+          "description": "IRR-S",
+          "status": "Planning",
+          "business_type": "project",
+          "category": "1.2 Regional Government Organizations",
+          "client": "Customer",
+          "work_type": "Irrigation Supply",
+          "contract_value": 1800000.0,
+          "metadata_row": 170,
+          "revenue_row": 171,
+          "revenue": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1260.0,
+            0.0,
+            0.0,
+            0.0,
+            540.0,
+            0.0,
+            0.0
+          ],
+          "receipts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1260.0,
+            0.0,
+            0.0,
+            0.0,
+            540.0,
+            0.0,
+            0.0
+          ],
+          "receipt_rows": [
+            177,
+            178
+          ],
+          "costs": [
+            {
+              "category": "Materials (Local Purchase)",
+              "source_row": 173,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                216.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                216.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 180,
+              "cash_basis": "manual"
+            },
+            {
+              "category": "Other Direct Costs",
+              "source_row": 174,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                864.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                864.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "cash_row": 181,
+              "cash_basis": "manual"
+            }
+          ],
+          "orders_received": {
+            "source_row": 45,
+            "label": "IRR-S",
+            "monthly": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1800.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        {
+          "code": "ALD-M-02",
+          "source_code": "ALD-M",
+          "description": "Supply & Installation of Laboratory & Material Testing Equipment",
+          "status": "Planning",
+          "business_type": "project",
+          "category": "1.1 Federal Government Organizations",
+          "client": "Customer",
+          "work_type": "Lab Equipment S&I",
+          "contract_value": 1000000.0,
+          "metadata_row": 186,
+          "revenue_row": 187,
+          "revenue": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            700.0,
+            0.0,
+            300.0
+          ],
+          "receipts": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            700.0,
+            0.0,
+            0.0,
+            300.0,
+            0.0
+          ],
+          "receipt_rows": [
+            192,
+            193
+          ],
+          "costs": [
+            {
+              "category": "Other Direct Costs",
+              "source_row": 189,
+              "monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                320.0,
+                0.0,
+                80.0
+              ],
+              "cash_monthly": [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                320.0,
+                0.0,
+                80.0
+              ],
+              "cash_row": 195,
+              "cash_basis": "manual"
+            }
+          ],
+          "orders_received": {
+            "source_row": 46,
+            "label": "Supply & Installation of Laboratory & Material Testing Equipment",
+            "monthly": [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1000.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "admin": {
+    "lines": [
+      {
+        "description": "Executive and management salaries",
+        "category": "Personnel & Payroll",
+        "source_row": 12,
+        "monthly": [
+          1646.0250492459,
+          1646.0250492459,
+          1646.0250492459,
+          5423.1916502514,
+          5423.1916502514,
+          5423.1916502514,
+          5423.1916502514,
+          5423.1916502514,
+          5423.1916502514,
+          5423.1916502514,
+          5423.1916502514,
+          5423.1916502514
+        ],
+        "cash_monthly": [
+          1646.0250492459,
+          1646.0250492459,
+          1646.0250492459,
+          5423.1916502514,
+          5423.1916502514,
+          5423.1916502514,
+          5423.1916502514,
+          5423.1916502514,
+          5423.1916502514,
+          5423.1916502514,
+          5423.1916502514,
+          5423.1916502514
+        ],
+        "cash_row": 12,
+        "cash_basis": "manual"
+      },
+      {
+        "description": "Administrative and clerical staff wages",
+        "category": "Personnel & Payroll",
+        "source_row": 13,
+        "monthly": [
+          23.0059095052,
+          23.0059095052,
+          23.0059095052,
+          75.7980301649,
+          75.7980301649,
+          75.7980301649,
+          75.7980301649,
+          75.7980301649,
+          75.7980301649,
+          75.7980301649,
+          75.7980301649,
+          75.7980301649
+        ],
+        "cash_monthly": [
+          23.0059095052,
+          23.0059095052,
+          23.0059095052,
+          75.7980301649,
+          75.7980301649,
+          75.7980301649,
+          75.7980301649,
+          75.7980301649,
+          75.7980301649,
+          75.7980301649,
+          75.7980301649,
+          75.7980301649
+        ],
+        "cash_row": 13,
+        "cash_basis": "manual"
+      },
+      {
+        "description": "Pension contribution – employer share (11%)",
+        "category": "Personnel & Payroll",
+        "source_row": 14,
+        "monthly": [
+          88.3485726046,
+          88.3485726046,
+          88.3485726046,
+          291.0838091318,
+          291.0838091318,
+          291.0838091318,
+          291.0838091318,
+          291.0838091318,
+          291.0838091318,
+          291.0838091318,
+          291.0838091318,
+          291.0838091318
+        ],
+        "cash_monthly": [
+          88.3485726046,
+          88.3485726046,
+          88.3485726046,
+          291.0838091318,
+          291.0838091318,
+          291.0838091318,
+          291.0838091318,
+          291.0838091318,
+          291.0838091318,
+          291.0838091318,
+          291.0838091318,
+          291.0838091318
+        ],
+        "cash_row": 14,
+        "cash_basis": "manual"
+      },
+      {
+        "description": "Staff medical allowance",
+        "category": "Personnel & Payroll",
+        "source_row": 15,
+        "monthly": [
+          34.1413577162,
+          34.1413577162,
+          34.1413577162,
+          112.4862140946,
+          112.4862140946,
+          112.4862140946,
+          112.4862140946,
+          112.4862140946,
+          112.4862140946,
+          112.4862140946,
+          112.4862140946,
+          112.4862140946
+        ],
+        "cash_monthly": [
+          34.1413577162,
+          34.1413577162,
+          34.1413577162,
+          112.4862140946,
+          112.4862140946,
+          112.4862140946,
+          112.4862140946,
+          112.4862140946,
+          112.4862140946,
+          112.4862140946,
+          112.4862140946,
+          112.4862140946
+        ],
+        "cash_row": 15,
+        "cash_basis": "manual"
+      },
+      {
+        "description": "Training and capacity building",
+        "category": "Personnel & Payroll",
+        "source_row": 16,
+        "monthly": [
+          31.385058654,
+          31.385058654,
+          31.385058654,
+          103.4049804487,
+          103.4049804487,
+          103.4049804487,
+          103.4049804487,
+          103.4049804487,
+          103.4049804487,
+          103.4049804487,
+          103.4049804487,
+          103.4049804487
+        ],
+        "cash_monthly": [
+          31.385058654,
+          31.385058654,
+          31.385058654,
+          103.4049804487,
+          103.4049804487,
+          103.4049804487,
+          103.4049804487,
+          103.4049804487,
+          103.4049804487,
+          103.4049804487,
+          103.4049804487,
+          103.4049804487
+        ],
+        "cash_row": 16,
+        "cash_basis": "manual"
+      },
+      {
+        "description": "Cleaning and janitorial services",
+        "category": "Office & Facilities",
+        "source_row": 18,
+        "monthly": [
+          6.2108605533,
+          6.2108605533,
+          6.2108605533,
+          20.4630464822,
+          20.4630464822,
+          20.4630464822,
+          20.4630464822,
+          20.4630464822,
+          20.4630464822,
+          20.4630464822,
+          20.4630464822,
+          20.4630464822
+        ],
+        "cash_monthly": [
+          6.2108605533,
+          6.2108605533,
+          6.2108605533,
+          20.4630464822,
+          20.4630464822,
+          20.4630464822,
+          20.4630464822,
+          20.4630464822,
+          20.4630464822,
+          20.4630464822,
+          20.4630464822,
+          20.4630464822
+        ],
+        "cash_row": 18,
+        "cash_basis": "manual"
+      },
+      {
+        "description": "Printing and photocopying",
+        "category": "Office & Facilities",
+        "source_row": 19,
+        "monthly": [
+          8.5996530738,
+          8.5996530738,
+          8.5996530738,
+          28.3334489754,
+          28.3334489754,
+          28.3334489754,
+          28.3334489754,
+          28.3334489754,
+          28.3334489754,
+          28.3334489754,
+          28.3334489754,
+          28.3334489754
+        ],
+        "cash_monthly": [
+          8.5996530738,
+          8.5996530738,
+          8.5996530738,
+          28.3334489754,
+          28.3334489754,
+          28.3334489754,
+          28.3334489754,
+          28.3334489754,
+          28.3334489754,
+          28.3334489754,
+          28.3334489754,
+          28.3334489754
+        ],
+        "cash_row": 19,
+        "cash_basis": "manual"
+      },
+      {
+        "description": "Vehicle fuel",
+        "category": "Vehicle & Transport",
+        "source_row": 21,
+        "monthly": [
+          78.205392056,
+          78.205392056,
+          78.205392056,
+          257.6648693147,
+          257.6648693147,
+          257.6648693147,
+          257.6648693147,
+          257.6648693147,
+          257.6648693147,
+          257.6648693147,
+          257.6648693147,
+          257.6648693147
+        ],
+        "cash_monthly": [
+          78.205392056,
+          78.205392056,
+          78.205392056,
+          257.6648693147,
+          257.6648693147,
+          257.6648693147,
+          257.6648693147,
+          257.6648693147,
+          257.6648693147,
+          257.6648693147,
+          257.6648693147,
+          257.6648693147
+        ],
+        "cash_row": 21,
+        "cash_basis": "manual"
+      },
+      {
+        "description": "Vehicle maintenance and repairs",
+        "category": "Vehicle & Transport",
+        "source_row": 22,
+        "monthly": [
+          27.5262399671,
+          27.5262399671,
+          27.5262399671,
+          90.6912533443,
+          90.6912533443,
+          90.6912533443,
+          90.6912533443,
+          90.6912533443,
+          90.6912533443,
+          90.6912533443,
+          90.6912533443,
+          90.6912533443
+        ],
+        "cash_monthly": [
+          27.5262399671,
+          27.5262399671,
+          27.5262399671,
+          90.6912533443,
+          90.6912533443,
+          90.6912533443,
+          90.6912533443,
+          90.6912533443,
+          90.6912533443,
+          90.6912533443,
+          90.6912533443,
+          90.6912533443
+        ],
+        "cash_row": 22,
+        "cash_basis": "manual"
+      },
+      {
+        "description": "Staff per diem and travel allowance",
+        "category": "Vehicle & Transport",
+        "source_row": 23,
+        "monthly": [
+          200.9525769559,
+          200.9525769559,
+          200.9525769559,
+          662.082474348,
+          662.082474348,
+          662.082474348,
+          662.082474348,
+          662.082474348,
+          662.082474348,
+          662.082474348,
+          662.082474348,
+          662.082474348
+        ],
+        "cash_monthly": [
+          200.9525769559,
+          200.9525769559,
+          200.9525769559,
+          662.082474348,
+          662.082474348,
+          662.082474348,
+          662.082474348,
+          662.082474348,
+          662.082474348,
+          662.082474348,
+          662.082474348,
+          662.082474348
+        ],
+        "cash_row": 23,
+        "cash_basis": "manual"
+      },
+      {
+        "description": "Legal and consultancy fees",
+        "category": "Professional & Advisory Services",
+        "source_row": 25,
+        "monthly": [
+          18.7428336224,
+          18.7428336224,
+          18.7428336224,
+          61.7523887925,
+          61.7523887925,
+          61.7523887925,
+          61.7523887925,
+          61.7523887925,
+          61.7523887925,
+          61.7523887925,
+          61.7523887925,
+          61.7523887925
+        ],
+        "cash_monthly": [
+          18.7428336224,
+          18.7428336224,
+          18.7428336224,
+          61.7523887925,
+          61.7523887925,
+          61.7523887925,
+          61.7523887925,
+          61.7523887925,
+          61.7523887925,
+          61.7523887925,
+          61.7523887925,
+          61.7523887925
+        ],
+        "cash_row": 25,
+        "cash_basis": "manual"
+      },
+      {
+        "description": "Professional memberships and subscriptions",
+        "category": "Professional & Advisory Services",
+        "source_row": 26,
+        "monthly": [
+          1.580278129,
+          1.580278129,
+          1.580278129,
+          5.206573957,
+          5.206573957,
+          5.206573957,
+          5.206573957,
+          5.206573957,
+          5.206573957,
+          5.206573957,
+          5.206573957,
+          5.206573957
+        ],
+        "cash_monthly": [
+          1.580278129,
+          1.580278129,
+          1.580278129,
+          5.206573957,
+          5.206573957,
+          5.206573957,
+          5.206573957,
+          5.206573957,
+          5.206573957,
+          5.206573957,
+          5.206573957,
+          5.206573957
+        ],
+        "cash_row": 26,
+        "cash_basis": "manual"
+      },
+      {
+        "description": "Bank service and account charges",
+        "category": "Banking & Finance",
+        "source_row": 28,
+        "monthly": [
+          6.2843618616,
+          6.2843618616,
+          6.2843618616,
+          20.7052127128,
+          20.7052127128,
+          20.7052127128,
+          20.7052127128,
+          20.7052127128,
+          20.7052127128,
+          20.7052127128,
+          20.7052127128,
+          20.7052127128
+        ],
+        "cash_monthly": [
+          6.2843618616,
+          6.2843618616,
+          6.2843618616,
+          20.7052127128,
+          20.7052127128,
+          20.7052127128,
+          20.7052127128,
+          20.7052127128,
+          20.7052127128,
+          20.7052127128,
+          20.7052127128,
+          20.7052127128
+        ],
+        "cash_row": 28,
+        "cash_basis": "manual"
+      },
+      {
+        "description": "Performance bond fees",
+        "category": "Banking & Finance",
+        "source_row": 29,
+        "monthly": [
+          44.3947902273,
+          44.3947902273,
+          44.3947902273,
+          146.2684032576,
+          146.2684032576,
+          146.2684032576,
+          146.2684032576,
+          146.2684032576,
+          146.2684032576,
+          146.2684032576,
+          146.2684032576,
+          146.2684032576
+        ],
+        "cash_monthly": [
+          44.3947902273,
+          44.3947902273,
+          44.3947902273,
+          146.2684032576,
+          146.2684032576,
+          146.2684032576,
+          146.2684032576,
+          146.2684032576,
+          146.2684032576,
+          146.2684032576,
+          146.2684032576,
+          146.2684032576
+        ],
+        "cash_row": 29,
+        "cash_basis": "manual"
+      },
+      {
+        "description": "Loan interest and charges",
+        "category": "Banking & Finance",
+        "source_row": 30,
+        "monthly": [
+          52.8106900303,
+          52.8106900303,
+          52.8106900303,
+          173.9964366566,
+          173.9964366566,
+          173.9964366566,
+          173.9964366566,
+          173.9964366566,
+          173.9964366566,
+          173.9964366566,
+          173.9964366566,
+          173.9964366566
+        ],
+        "cash_monthly": [
+          52.8106900303,
+          52.8106900303,
+          52.8106900303,
+          173.9964366566,
+          173.9964366566,
+          173.9964366566,
+          173.9964366566,
+          173.9964366566,
+          173.9964366566,
+          173.9964366566,
+          173.9964366566,
+          173.9964366566
+        ],
+        "cash_row": 30,
+        "cash_basis": "manual"
+      },
+      {
+        "description": "Trade license and renewal fees",
+        "category": "Regulatory & Permits",
+        "source_row": 32,
+        "monthly": [
+          15.9865345603,
+          15.9865345603,
+          15.9865345603,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466
+        ],
+        "cash_monthly": [
+          15.9865345603,
+          15.9865345603,
+          15.9865345603,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466
+        ],
+        "cash_row": 32,
+        "cash_basis": "manual"
+      },
+      {
+        "description": "Software subscriptions and licenses",
+        "category": "Technology & IT",
+        "source_row": 34,
+        "monthly": [
+          159.7918442948,
+          159.7918442948,
+          159.7918442948,
+          526.4693852351,
+          526.4693852351,
+          526.4693852351,
+          526.4693852351,
+          526.4693852351,
+          526.4693852351,
+          526.4693852351,
+          526.4693852351,
+          526.4693852351
+        ],
+        "cash_monthly": [
+          479.3755328845,
+          0.0,
+          0.0,
+          1579.4081557052,
+          0.0,
+          0.0,
+          1579.4081557052,
+          0.0,
+          0.0,
+          1579.4081557052,
+          0.0,
+          0.0
+        ],
+        "cash_row": 35,
+        "cash_basis": "manual"
+      },
+      {
+        "description": "Hardware and computer equipment",
+        "category": "Technology & IT",
+        "source_row": 36,
+        "monthly": [
+          10.6209390527,
+          10.6209390527,
+          10.6209390527,
+          34.9930203158,
+          34.9930203158,
+          34.9930203158,
+          34.9930203158,
+          34.9930203158,
+          34.9930203158,
+          34.9930203158,
+          34.9930203158,
+          34.9930203158
+        ],
+        "cash_monthly": [
+          31.8628171581,
+          0.0,
+          0.0,
+          104.9790609473,
+          0.0,
+          0.0,
+          104.9790609473,
+          0.0,
+          0.0,
+          104.9790609473,
+          0.0,
+          0.0
+        ],
+        "cash_row": 37,
+        "cash_basis": "manual"
+      },
+      {
+        "description": "Bid preparation and tender costs",
+        "category": "Business Development",
+        "source_row": 39,
+        "monthly": [
+          5.3655955076,
+          5.3655955076,
+          5.3655955076,
+          17.6781348308,
+          17.6781348308,
+          17.6781348308,
+          17.6781348308,
+          17.6781348308,
+          17.6781348308,
+          17.6781348308,
+          17.6781348308,
+          17.6781348308
+        ],
+        "cash_monthly": [
+          5.3655955076,
+          5.3655955076,
+          5.3655955076,
+          17.6781348308,
+          17.6781348308,
+          17.6781348308,
+          17.6781348308,
+          17.6781348308,
+          17.6781348308,
+          17.6781348308,
+          17.6781348308,
+          17.6781348308
+        ],
+        "cash_row": 39,
+        "cash_basis": "manual"
+      },
+      {
+        "description": "Marketing and branding",
+        "category": "Business Development",
+        "source_row": 40,
+        "monthly": [
+          15.9865345603,
+          15.9865345603,
+          15.9865345603,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466
+        ],
+        "cash_monthly": [
+          15.9865345603,
+          15.9865345603,
+          15.9865345603,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466,
+          52.6711551466
+        ],
+        "cash_row": 40,
+        "cash_basis": "manual"
+      },
+      {
+        "description": "Depreciation and amortization",
+        "category": "Contingency & Other  — Accrual only",
+        "source_row": 42,
+        "monthly": [
+          24.0349278217,
+          24.0349278217,
+          24.0349278217,
+          79.1883573928,
+          79.1883573928,
+          79.1883573928,
+          79.1883573928,
+          79.1883573928,
+          79.1883573928,
+          79.1883573928,
+          79.1883573928,
+          79.1883573928
+        ],
+        "cash_monthly": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "cash_row": null,
+        "cash_basis": "noncash"
+      }
+    ]
+  },
+  "stock_purchases": [
+    {
+      "department": "EMD",
+      "description": "EMD-Import Purchase Plan 2019 E.C",
+      "source_row": 23,
+      "monthly": [
+        12608.10216,
+        0.0,
+        0.0,
+        10068.3308,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "notes": "💱  Currency:  1 USD = 163 ETB   ·   Total invoice value:  72,972 USD  =  11894.44 K ETB  (11,894,436 ETB)\n▸ Purchased Items  —  1 item  ·  Total: 72,972 USD = 11894.44 K ETB\nItem Name   ×   Qty   @   Unit Cost (USD)   →   Unit Cost (K ETB)   →   Line Total (K ETB)\nEMD-Import Purchase Plan 2019 E.C   ×  1   @  72,972 USD/unit   →   11894.436 K ETB/unit   (72,972 USD)\nTotal Items Purchase Value   (72,972 USD × 163 ETB/USD ÷ 1,000)\n▸ Payment Schedule  —  1 slot  (% of 72,972 USD = 11894.44 K ETB)\n↳ Balance  (100% · Jul)  (72,972 USD)\n▸ Import Charges  —  total: 10782.0 K\n↳ LC Bank Commission 6%  ·  paid Jul\n↳ Customs Duty 30%  ·  paid Oct\n↳ Freight / Shipping  ·  paid Oct\n↳ Port & Handling  ·  paid Oct\nTotal Cash Out — This Plan\n🚢 Import  [EMD]  ·  EMD-Import Purchase Plan 2019 E.C (Copy)"
+    },
+    {
+      "department": "EMD",
+      "description": "EMD-Import Purchase Plan 2019 E.C (Copy)",
+      "source_row": 42,
+      "monthly": [
+        0.0,
+        0.0,
+        10494.0,
+        0.0,
+        0.0,
+        9470.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "notes": "💱  Currency:  1 USD = 165 ETB   ·   Total invoice value:  60,000 USD  =  9900.00 K ETB  (9,900,000 ETB)\n▸ Purchased Items  —  1 item  ·  Total: 60,000 USD = 9900.00 K ETB\nItem Name   ×   Qty   @   Unit Cost (USD)   →   Unit Cost (K ETB)   →   Line Total (K ETB)\nEMD-Import Purchase Plan 2019 E.C   ×  1   @  60,000 USD/unit   →   9900.000 K ETB/unit   (60,000 USD)\nTotal Items Purchase Value   (60,000 USD × 165 ETB/USD ÷ 1,000)\n▸ Payment Schedule  —  1 slot  (% of 60,000 USD = 9900.00 K ETB)\n↳ Balance  (100% · Sep)  (60,000 USD)\n▸ Import Charges  —  total: 10064.0 K\n↳ LC Bank Commission 6%  ·  paid Sep\n↳ Customs Duty 30%  ·  paid Dec\n↳ Freight / Shipping  ·  paid Dec\n↳ Port & Handling  ·  paid Dec\nTotal Cash Out — This Plan\n— ALD Department Plans —\n🚢 Import  [ALD]  ·  ALD-Import Purchase Plan 2019 E.C"
+    },
+    {
+      "department": "ALD",
+      "description": "ALD-Import Purchase Plan 2019 E.C",
+      "source_row": 63,
+      "monthly": [
+        724.086,
+        0.0,
+        504.93,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "notes": "💱  Currency:  1 USD = 165 ETB   ·   Total invoice value:  4,140 USD  =  683.10 K ETB  (683,100 ETB)\n▸ Purchased Items  —  1 item  ·  Total: 4,140 USD = 683.10 K ETB\nItem Name   ×   Qty   @   Unit Cost (USD)   →   Unit Cost (K ETB)   →   Line Total (K ETB)\nALD-Import Purchase Plan 2019 E.C   ×  1   @  4,140 USD/unit   →   683.100 K ETB/unit   (4,140 USD)\nTotal Items Purchase Value   (4,140 USD × 165 ETB/USD ÷ 1,000)\n▸ Payment Schedule  —  1 slot  (% of 4,140 USD = 683.10 K ETB)\n↳ Advance  (100% · Jul)  (4,140 USD)\n▸ Import Charges  —  total: 545.9 K\n↳ LC Bank Commission 6%  ·  paid Jul\n↳ Customs Duty 30%  ·  paid Sep\n↳ Freight / Shipping  ·  paid Sep\n↳ Port & Handling  ·  paid Sep\nTotal Cash Out — This Plan"
+    }
+  ],
+  "source_assumptions": [
+    {
+      "row": 1,
+      "values": [
+        "Acme Engineering and Trading PLC — EFY 2019 | Budget Assumptions"
+      ]
+    },
+    {
+      "row": 2,
+      "values": [
+        "Assumptions underlying the EFY 2019 budget  ·  July 8, 2026 – July 7, 2027"
+      ]
+    },
+    {
+      "row": 3,
+      "values": [
+        "Generated: 18 Sept 2026   ·   FOR MANAGEMENT APPROVAL"
+      ]
+    },
+    {
+      "row": 6,
+      "values": [
+        "GENERAL"
+      ]
+    },
+    {
+      "row": 7,
+      "values": [
+        "Budget is prepared for Ethiopian Fiscal Year 2019 (July 8, 2026 – July 7, 2027)."
+      ]
+    },
+    {
+      "row": 8,
+      "values": [
+        "All amounts are in Ethiopian Birr thousands (ETB '000) unless otherwise stated."
+      ]
+    },
+    {
+      "row": 9,
+      "values": [
+        "These accounts are for internal management use only and are not audited."
+      ]
+    },
+    {
+      "row": 11,
+      "values": [
+        "REVENUE"
+      ]
+    },
+    {
+      "row": 12,
+      "values": [
+        "Revenue is recognised on an accrual basis, based on percentage of project completion."
+      ]
+    },
+    {
+      "row": 13,
+      "values": [
+        "Monthly revenue figures follow each project's contract milestone schedule."
+      ]
+    },
+    {
+      "row": 14,
+      "values": [
+        "Withholding Tax (WHT) is deducted by clients before cash is remitted to the company."
+      ]
+    },
+    {
+      "row": 16,
+      "values": [
+        "COST OF SALES"
+      ]
+    },
+    {
+      "row": 17,
+      "values": [
+        "Direct project costs are matched to revenue and recognised as work progresses."
+      ]
+    },
+    {
+      "row": 18,
+      "values": [
+        "Stock purchases are treated as cash outflows only — inventory asset on the balance sheet."
+      ]
+    },
+    {
+      "row": 19,
+      "values": [
+        "Cost of Goods Sold (COGS) for stock is recognised at the point of sale or use on a project."
+      ]
+    },
+    {
+      "row": 21,
+      "values": [
+        "ADMIN & OVERHEAD"
+      ]
+    },
+    {
+      "row": 22,
+      "values": [
+        "Admin and overhead budget is prepared on a bottom-up basis, line item by line item."
+      ]
+    },
+    {
+      "row": 23,
+      "values": [
+        "All admin expenditure requires management approval before being incurred."
+      ]
+    },
+    {
+      "row": 24,
+      "values": [
+        "Non-cash items (depreciation, amortisation) are included in accrual figures only, not cash flow."
+      ]
+    },
+    {
+      "row": 26,
+      "values": [
+        "TAXATION"
+      ]
+    },
+    {
+      "row": 27,
+      "values": [
+        "Corporate Income Tax (CIT) is applied at 30% of Profit Before Tax, per Ethiopian Income Tax Proclamation No. 979/2016."
+      ]
+    },
+    {
+      "row": 28,
+      "values": [
+        "WHT withheld by clients is treated as an advance tax payment and credited against the CIT liability."
+      ]
+    },
+    {
+      "row": 29,
+      "values": [
+        "Only the net tax payable (CIT minus WHT credit) is reflected as a cash outflow."
+      ]
+    },
+    {
+      "row": 31,
+      "values": [
+        "CASH FLOW"
+      ]
+    },
+    {
+      "row": 32,
+      "values": [
+        "Cash flow is prepared on an actual receipts-and-payments basis."
+      ]
+    },
+    {
+      "row": 33,
+      "values": [
+        "The opening cash balance is the verified bank balance at the start of July."
+      ]
+    },
+    {
+      "row": 34,
+      "values": [
+        "Payment timing follows signed contracts and purchase orders. No working capital buffer is modelled."
+      ]
+    },
+    {
+      "row": 36,
+      "values": [
+        "KEY RISKS"
+      ]
+    },
+    {
+      "row": 37,
+      "values": [
+        "Revenue may vary if project milestones are delayed or contract scope changes."
+      ]
+    },
+    {
+      "row": 38,
+      "values": [
+        "Imported stock purchases carry FX exposure to USD/ETB rate movements."
+      ]
+    },
+    {
+      "row": 39,
+      "values": [
+        "Delays in client WHT remittances to ERCA will create a short-term cash flow gap."
+      ]
+    },
+    {
+      "row": 40,
+      "values": [
+        "Admin costs may overrun if unplanned expenditure is approved during the year."
+      ]
+    }
+  ]
+}

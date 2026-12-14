@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="sale_order_budget_form" model="ir.ui.view">
+        <field name="name">sale.order.form.acme.budget</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='partner_id']" position="after">
+                <field name="budget_department_id" options="{'no_create': True}"/>
+            </xpath>
+            <xpath expr="//page[@name='order_lines']" position="after">
+                <page string="Budget" name="acme_budget">
+                    <group>
+                        <field name="budget_department_id" options="{'no_create': True}"/>
+                        <div class="text-muted">Select a revenue budget line for each sale line. Choices are limited to approved budgets for this department.</div>
+                    </group>
+                    <field name="order_line" mode="list" readonly="state == 'cancel' or locked">
+                        <list string="Sales Budget Allocation" editable="bottom">
+                            <field name="display_type" column_invisible="True"/>
+                            <field name="budget_currency_id" column_invisible="True"/>
+                            <field name="product_id" readonly="1" optional="show"/>
+                            <field name="name" string="Description" readonly="1"/>
+                            <field name="budget_line_id" string="Budget Line / Planning Item" width="260px" domain="[('department_id', '=', parent.budget_department_id), ('plan_type', '=', 'revenue'), ('budget_id.state', '=', 'approved'), ('company_id', '=', parent.company_id)]" options="{'no_create': True}"/>
+                            <field name="budget_category" string="Budget Category" width="145px" readonly="1"/>
+                            <field name="budget_business_type" string="Business Type" width="110px" readonly="1"/>
+                            <field name="budget_amount" string="Budget Amount" width="135px" widget="monetary" readonly="1"/>
+                            <field name="budget_remaining" string="Balance / Remaining" width="145px" widget="monetary" readonly="1"/>
+                            <field name="price_subtotal" string="Sale Amount" readonly="1" sum="Total"/>
+                        </list>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="purchase_order_budget_form" model="ir.ui.view">
+        <field name="name">purchase.order.form.acme.budget</field>
+        <field name="model">purchase.order</field>
+        <field name="inherit_id" ref="purchase.purchase_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='partner_id']" position="after">
+                <field name="budget_department_id" options="{'no_create': True}"/>
+            </xpath>
+            <xpath expr="//page[@name='products']" position="after">
+                <page string="Budget" name="acme_budget">
+                    <group>
+                        <field name="budget_department_id" options="{'no_create': True}"/>
+                        <div class="text-muted">Select a cost or stock-purchase budget line for each purchase line. Choices are limited to approved budgets for this department.</div>
+                    </group>
+                    <field name="order_line" mode="list" readonly="state == 'cancel' or locked">
+                        <list string="Purchase Budget Allocation" editable="bottom">
+                            <field name="display_type" column_invisible="True"/>
+                            <field name="budget_currency_id" column_invisible="True"/>
+                            <field name="product_id" readonly="1" optional="show"/>
+                            <field name="name" string="Description" readonly="1"/>
+                            <field name="budget_line_id" string="Budget Line / Planning Item" width="260px" domain="[('department_id', '=', parent.budget_department_id), ('plan_type', '=', 'cost'), ('budget_id.state', '=', 'approved'), ('company_id', '=', parent.company_id)]" options="{'no_create': True}"/>
+                            <field name="budget_category" string="Budget Category" width="145px" readonly="1"/>
+                            <field name="budget_business_type" string="Business Type" width="110px" readonly="1"/>
+                            <field name="budget_amount" string="Budget Amount" width="135px" widget="monetary" readonly="1"/>
+                            <field name="budget_remaining" string="Balance / Remaining" width="145px" widget="monetary" readonly="1"/>
+                            <field name="price_subtotal" string="Purchase Amount" readonly="1" sum="Total"/>
+                        </list>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="account_move_budget_form" model="ir.ui.view">
+        <field name="name">account.move.form.acme.budget</field>
+        <field name="model">account.move</field>
+        <field name="inherit_id" ref="account.view_move_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//page[@name='invoice_tab']" position="after">
+                <page string="Budget" name="acme_budget_invoice">
+                    <field name="invoice_line_ids" readonly="1">
+                        <list create="0" edit="0" delete="0">
+                            <field name="display_type" column_invisible="True"/>
+                            <field name="budget_currency_id" column_invisible="True"/>
+                            <field name="name" string="Invoice / Bill Line" width="220px"/>
+                            <field name="budget_line_id" string="Budget Line / Planning Item" width="260px"/>
+                            <field name="budget_category" string="Budget Category" width="145px"/>
+                            <field name="budget_business_type" string="Business Type" width="110px"/>
+                            <field name="budget_amount" string="Budget Amount" width="135px" widget="monetary"/>
+                            <field name="budget_remaining" string="Balance / Remaining" width="145px" widget="monetary"/>
+                        </list>
+                    </field>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>
