@@ -330,8 +330,11 @@ def uninstall_hook(env):
         ("res_id", "in", corporate.ids),
         ("name", "=", "AcmeEngTrading_Plan_EFY2019_2026-09-18.xlsx"),
     ]).unlink()
+    env.flush_all()
     corporate.unlink()
     budgets = env["acme.department.budget"].sudo().search([
         ("name", "like", f"{DEMO_PREFIX}-%")])
     budgets.with_context(acme_demo_cleanup=True).write({"state": "draft"})
     budgets.unlink()
+    env.transaction.tocompute.clear()
+    env.invalidate_all()
